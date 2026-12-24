@@ -248,7 +248,7 @@ export function eventLayers(args: {
       new SimpleMeshLayer<Debris>({
         id: "event-debris",
         data: debris,
-        mesh: DEBRIS,
+        mesh: DEBRIS as never,
         getPosition: (d) => [d.at[0], d.at[1], 0.2],
         getOrientation: (d) => [0, 0, -d.yaw],
         getColor: [120, 108, 96, 255],
@@ -262,7 +262,7 @@ export function eventLayers(args: {
       new SimpleMeshLayer<Barrier>({
         id: "event-barriers",
         data: barriers.slice(0, 24),
-        mesh: BARRIER,
+        mesh: BARRIER as never,
         getPosition: (d) => [d.at[0], d.at[1], 0.15],
         getOrientation: (d) => [0, 0, -d.yaw],
         getColor: [214, 160, 32, 255],
@@ -276,7 +276,7 @@ export function eventLayers(args: {
       new SimpleMeshLayer<Lamp>({
         id: "event-signals",
         data: lamps.slice(0, dense ? 32 : 16),
-        mesh: LAMP,
+        mesh: LAMP as never,
         getPosition: (d) => [d.at[0], d.at[1], 0],
         getColor: (d) => d.color,
         sizeScale: 1,

@@ -248,7 +248,7 @@ export function attachVehicles(map: MapLibreMap, onPick: (id: string | null) => 
                   new SimpleMeshLayer<VehiclePose>({
                     id: `vehicle-bodies-${role}`,
                     data: shown.filter((pose) => pose.role === role),
-                    mesh: MESH[role],
+                    mesh: MESH[role] as never,
                     getPosition: (d) => [d.at[0], d.at[1], 0.4],
                     getOrientation: (d) => [0, 0, -d.bearing],
                     getColor: COLORS[role],
@@ -259,7 +259,7 @@ export function attachVehicles(map: MapLibreMap, onPick: (id: string | null) => 
               new SimpleMeshLayer<VehiclePose>({
                 id: "vehicle-lights",
                 data: shown.filter((pose) => pose.role !== "car" && pose.responding),
-                mesh: LIGHT_MESH,
+                mesh: LIGHT_MESH as never,
                 getPosition: (d) => [d.at[0], d.at[1], 0.4],
                 getOrientation: (d) => [0, 0, -d.bearing],
                 getColor: (d) => flashColor(d.role, args.timeS, !args.reduce),
