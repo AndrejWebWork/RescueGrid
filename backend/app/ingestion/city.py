@@ -471,6 +471,8 @@ def attach_city_osm(store) -> str:
     """Load the gitignored city extract. Tests skip this unless RESCUE_LOAD_OSM=1."""
     import os
 
+    if os.environ.get("VERCEL"):
+        return "OSM city extract is local-only. Vercel serves the schematic catalog."
     if "pytest" in sys.modules and os.environ.get("RESCUE_LOAD_OSM") != "1":
         return "skipped during tests"
     path = DATA_DIR / "raw" / "skopje-city.osm"

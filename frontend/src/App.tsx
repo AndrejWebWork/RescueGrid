@@ -409,7 +409,9 @@ export function App() {
         const listed = await api.scenarios();
         if (cancelled) return;
         setScenarios(listed.scenarios);
-        const preferred = ["skopje-quake-centar", "skopje-quiet"].find((id) => listed.scenarios.some((item) => item.id === id));
+        const preferred = ["skopje-quake-centar", "skopje-quiet", "skopje-s02-s1", "skopje-s00-s1"].find((id) =>
+          listed.scenarios.some((item) => item.id === id),
+        );
         if (preferred) setScenarioId(preferred);
         setLink("local");
         void patchCatalog({ scenarios: listed.scenarios });
@@ -634,26 +636,43 @@ export function App() {
     setError(null);
     setScreen("live");
     try {
+      const sync = window.location.hostname !== "127.0.0.1" && window.location.hostname !== "localhost";
       const payload = await api.run(
-        { scenario_id: scenario.id, planner, sync: false, speed_ms: speed, extra_incidents: extra },
+        { scenario_id: scenario.id, planner, sync, speed_ms: speed, extra_incidents: extra },
         controller.signal,
       );
       if (controller.signal.aborted) return;
-      setLiveRunId(payload.id);
       setRun(payload);
-      setIndex(0);
+      const frames = payload.frames ?? [];
+      if (frames.length) {
+        if (seekTime != null) {
+          const at = frames.findIndex((item) => item.time_s >= seekTime);
+          setIndex(at < 0 ? frames.length - 1 : at);
+        } else {
+          setIndex(sync ? 0 : frames.length - 1);
+        }
+      } else {
+        setIndex(0);
+      }
+      if (sync || ["completed", "failed", "cancelled"].includes(payload.status)) {
+        setLiveRunId(null);
+        setPlaying(sync && payload.status === "completed");
+        if (payload.status === "completed") void patchCatalog({ run: payload });
+        return;
+      }
+      setLiveRunId(payload.id);
       setPlaying(false);
       while (!controller.signal.aborted) {
         const detail = await api.runDetail(payload.id);
         if (controller.signal.aborted) return;
         setRun(detail);
-        const frames = detail.frames ?? [];
-        if (frames.length) {
+        const next = detail.frames ?? [];
+        if (next.length) {
           if (seekTime != null) {
-            const at = frames.findIndex((item) => item.time_s >= seekTime);
-            setIndex(at < 0 ? frames.length - 1 : at);
+            const at = next.findIndex((item) => item.time_s >= seekTime);
+            setIndex(at < 0 ? next.length - 1 : at);
           } else {
-            setIndex(frames.length - 1);
+            setIndex(next.length - 1);
           }
         }
         if (["completed", "failed", "cancelled"].includes(detail.status)) {

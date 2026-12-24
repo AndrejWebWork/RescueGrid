@@ -31,11 +31,14 @@ class Settings(BaseModel):
     def from_env(cls) -> "Settings":
         origins = os.environ.get("RESCUE_CORS", "")
         extra = [o.strip() for o in origins.split(",") if o.strip()]
+        cors = extra or list(cls().cors_origins)
+        if os.environ.get("VERCEL"):
+            cors = ["*"]
         return cls(
             bind_host=os.environ.get("RESCUE_BIND", "127.0.0.1"),
             port=int(os.environ.get("RESCUE_PORT", "8017")),
             database_url=os.environ.get("DATABASE_URL", ""),
-            cors_origins=extra or cls().cors_origins,
+            cors_origins=cors,
         )
 
 

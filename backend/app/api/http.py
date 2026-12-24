@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import threading
 import time
 from collections import defaultdict
@@ -113,7 +114,8 @@ class OsmImportBody(BaseModel):
 
 def _limit(request: Request) -> None:
     now = time.monotonic()
-    key = request.client.host if request.client else "local"
+    forwarded = (request.headers.get("x-forwarded-for") or "").split(",")[0].strip()
+    key = forwarded or (request.client.host if request.client else "local")
     hits = [stamp for stamp in _HITS[key] if now - stamp < 60]
     if len(hits) >= 60:
         fail(429, "rate_limited")
@@ -675,6 +677,8 @@ def start_run(
     ticks = scenario.horizon_s // scenario.tick_s
     if ticks > 120:
         fail(422, "horizon_limit")
+    if os.environ.get("VERCEL"):
+        body.sync = True
     record = RunRecord(
         id=store.new_id("run"),
         scenario_id=scenario.id,

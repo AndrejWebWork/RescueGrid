@@ -49,7 +49,7 @@
 - IndexedDB кеш на последниот каталог во прелистувачот.
 - Service worker за школката и плочките.
 - Снимена вежба `frontend/public/fixtures/replay.json` (806 луѓе, шематска мрежа).
-- Фронтот е качен на Vercel: [frontend-eight-rho-w7jyuhkrtu.vercel.app](https://frontend-eight-rho-w7jyuhkrtu.vercel.app). Таму **нема API**, па се прикажува снимката. **Run Simulation** е исклучено. Пописот 526.502 и нова пресметка се само со локалниот сервер.
+- Фронтот и API-то се на Vercel: [frontend-eight-rho-w7jyuhkrtu.vercel.app](https://frontend-eight-rho-w7jyuhkrtu.vercel.app). Вежбата се пресметува синхроно на `/api/v1`. Нема жив OSM извадок на тој хост; шематските и играчките сценарија работат. Инструкторски наредби во тек на пуштање остануваат на локалниот сервер.
 
 ## Што намерно не е во интерфејсот
 - Жив диспеч, јавни аларми, контрола на семафори.

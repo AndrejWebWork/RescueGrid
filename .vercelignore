@@ -1,0 +1,10 @@
+data/raw
+**/.venv
+**/node_modules
+.env.local
+frontend/.vercel
+.vercel
+**/.pytest_cache
+**/__pycache__
+frontend/dist
+backend/tests

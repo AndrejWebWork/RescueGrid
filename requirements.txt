@@ -1,0 +1,10 @@
+fastapi==0.115.6
+pydantic==2.10.6
+starlette==0.41.3
+networkx==3.4.2
+numpy==2.1.3
+ortools==9.11.4210
+sqlalchemy==2.0.36
+psycopg[binary]==3.2.3
+pyproj==3.7.1
+httpx==0.28.1

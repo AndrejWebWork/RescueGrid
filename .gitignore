@@ -25,3 +25,6 @@ experiments/results/*.png
 backend/.venv/
 frontend/.vercel/
 .vercel/
+
+.vercel
+.env*.local
