@@ -1,0 +1,28 @@
+catalog:
+  - id: toy-grid
+    builder: backend/app/ingestion/toy.py
+    crs: EPSG:4326
+    distance: explicit meters
+    license: project code; license not yet selected
+  - id: access-grid
+    builder: backend/app/ingestion/toy.py
+    crs: EPSG:4326
+    distance: explicit meters
+  - id: skopje-centar
+    builder: backend/app/ingestion/skopje.py
+    version: skopje-schematic-1
+    crs: EPSG:4326
+    distance: haversine meters
+    note: Original schematic. Not an OSM extract and not a damage survey.
+  - id: skopje-centar-osm
+    builder: backend/app/ingestion/osm.py
+    bbox: [21.4150, 41.9880, 21.4450, 42.0080]
+    crs: EPSG:4326
+    distance: EPSG:32634
+    license: ODbL-1.0 when fetched; synthetic-fixture for data/synthetic/osm/mini_district.osm
+    note: Produced locally. Raw extract and derived GeoJSON are gitignored.
+replay:
+  file: frontend/public/fixtures/replay.json
+  scenario: skopje-s02-s1
+  planner: ahea
+  produced_by: scripts/export_artifacts.py

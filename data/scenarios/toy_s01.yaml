@@ -1,0 +1,26 @@
+id: toy-s01
+family: S01
+network: toy-grid
+seed: 1
+tick_s: 60
+horizon_s: 960
+note: Executable definition is backend/app/ingestion/scenarios.py. This file is the human-readable outline.
+groups:
+  - id: early
+    count: 50
+    earliest_departure_s: 0
+  - id: late
+    count: 50
+    earliest_departure_s: 360
+  - id: stable
+    count: 30
+    origin: B
+    earliest_departure_s: 360
+incidents:
+  - id: close_bridge
+    type: road_closure
+    edges: [e_as, e_as_alt]
+    effective_at_s: 120
+    report_at_s: 120
+    confidence: 0.95
+    simulation_only: true

@@ -1,0 +1,146 @@
+{
+  "name": "toy_paired_v1",
+  "simulation_only": true,
+  "sample_size_note": "Thirty paired seeds on the toy suite. With jitter off, incident times do not depend on the seed; the seed is only the solver seed, so service totals are expected to repeat. Jitter on shifts event ticks by seed % 3, which is three timing patterns, not thirty independent incident processes. Skopje is one schematic seed and is not a second-city holdout. The medical block uses the same thirty seeds on the quiet S00 road exercise and one planner, because casualty routing does not call the evacuation solver. Those seeds are not thirty different casualty processes. Thirty was chosen because a full pass stays local and finishes in about a minute on this graph size; it is not a power calculation.",
+  "metric_definitions": {
+    "service_rate": "Arrived people divided by the initial population at the horizon.",
+    "unserved_people": "Initial population minus arrived people at the horizon.",
+    "exposure_person_min": "Modeled hazard-weighted person-minutes accumulated by the flow simulator.",
+    "queue_person_min": "Person-minutes spent waiting or holding.",
+    "peak_waiting": "Largest waiting count on any tick.",
+    "time_to_90_s": "First clock time at which arrived people reach 90 percent. Empty when not reached.",
+    "time_to_95_s": "First clock time at which arrived people reach 95 percent. Empty when not reached.",
+    "clearance_s": "First clock time at which everyone has arrived. Empty when not reached.",
+    "replanning_latency_p50_ms": "Median wall-clock milliseconds from a replan request to a checked plan. Not a reproducible outcome.",
+    "assisted_service_rate": "Arrived assisted people divided by assisted people in the scenario. 1 when the scenario has none.",
+    "plan_churn_fraction": "Share of people on the latest plan whose route or shelter differs from the previous plan.",
+    "capacity_violations": "Count of road, shelter, accessible-place, or seat overload issues on checked plans.",
+    "rejected_plans": "Plans the independent validator did not accept.",
+    "validated_plans": "Plans the independent validator accepted.",
+    "medical_demand": "Casualty aggregate plus surges the medical clock has already been told about.",
+    "medical_served": "Assigned casualties whose arrival tick is within the exercise horizon.",
+    "unmet_medical_demand": "Medical demand minus casualties who arrive at a synthetic hospital within the horizon.",
+    "transfer_success": "On-time medical arrivals divided by assigned casualties. 1 when nobody was assigned.",
+    "hospital_utilization_max": "Highest occupied beds divided by open beds across synthetic hospitals.",
+    "icu_utilization_max": "Highest occupied ICU places divided by open ICU places. 0 when no ICU is open.",
+    "resource_shortages": "Stocks below their scenario minimum after reported shortage events.",
+    "overload_flags": "Hospitals whose projected occupancy is at least 90 percent of open beds.",
+    "diverted_people": "Assigned people placed somewhere other than the shortest-path hospital.",
+    "critical_diverted": "Critical aggregates placed away from the shortest-path hospital.",
+    "suggestion_transfers": "Stock moves proposed on paper. They are not executed and they are not a dispatch.",
+    "medical_valid": "The independent medical checker accepted the assignments against the reported snapshot."
+  },
+  "environment": {
+    "generated_at_utc": "2026-12-02T22:59:28.729581+00:00",
+    "python": "3.12.3",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+    "packages": {
+      "ortools": "9.15.6755",
+      "numpy": "2.5.5",
+      "pydantic": "2.14.4",
+      "networkx": "3.7",
+      "fastapi": "0.165.0"
+    },
+    "git_commit_at_start": "99ff4daba80acc2f883035a058b3092821247e21",
+    "config_path": "experiments/configs/toy_paired.json",
+    "config_sha256": "1477c957051373a02c1dce75de2839640cb53f173cc40ecfcb99b1be5ade486c",
+    "command": "python3 experiments/run_study.py experiments/configs/toy_paired.json"
+  },
+  "runs": 2330,
+  "conservation_failures": 0,
+  "capacity_violations": 396,
+  "claims": [
+    {
+      "claim_id": "C0",
+      "claim": "The prototype does not send alerts or dispatch resources.",
+      "comparison": "Code inspection",
+      "scenario": "n/a",
+      "evidence": "backend/tests/test_api.py::test_health_and_dispatch_block",
+      "status": "supported_by_test",
+      "result": "The dispatch path returns 403. This study does not re-check it.",
+      "limitations": "Local process only."
+    },
+    {
+      "claim_id": "C1",
+      "claim": "On toy S01, AHEA leaves fewer people unserved than B1 and still serves the late group.",
+      "comparison": "AHEA vs B1",
+      "scenario": "toy S01, jitter off",
+      "evidence": "experiments/results/toy_paired_v1/runs.csv",
+      "status": "supported_on_this_sample",
+      "result": "On 30 paired seeds, AHEA median unserved 50.0; B1 median unserved 100.0.",
+      "limitations": "Toy graph. B2 can match AHEA. Not a city result."
+    },
+    {
+      "claim_id": "C2",
+      "claim": "Dropping the uncertainty penalty on S06 leaves the late group unserved.",
+      "comparison": "AHEA vs ahea_no_uncertainty",
+      "scenario": "toy S06",
+      "evidence": "experiments/results/toy_paired_v1/ablations.csv",
+      "status": "supported_on_this_sample",
+      "result": "Late arrivals, median AHEA 50.0; without the uncertainty penalty 0.0.",
+      "limitations": "One contradictory-report rule. Not a sensor study."
+    },
+    {
+      "claim_id": "C3",
+      "claim": "A plan that ignores accessible shelter places is rejected, and those people do not arrive.",
+      "comparison": "AHEA vs ahea_no_access",
+      "scenario": "toy S07",
+      "evidence": "experiments/results/toy_paired_v1/ablations.csv",
+      "status": "supported_on_this_sample",
+      "result": "Assisted arrivals 20.0 with AHEA and 0.0 when the planner ignores accessible places.",
+      "limitations": "Single synthetic access grid. Not a study with affected communities."
+    },
+    {
+      "claim_id": "C4",
+      "claim": "Median replanning latency is at least 20 percent lower than B4 with at most 2 percentage points less service.",
+      "comparison": "AHEA vs B4",
+      "scenario": "paired toy families other than S00",
+      "evidence": "experiments/results/toy_paired_v1/summary.csv",
+      "status": "not_supported",
+      "result": "The 20 percent latency target is not met on this sample.",
+      "limitations": "Latencies are wall-clock milliseconds on a toy graph. They are not a reproducible outcome and not a field timing."
+    },
+    {
+      "claim_id": "C5",
+      "claim": "Schematic Skopje S02 seed 1 clears the synthetic population under AHEA.",
+      "comparison": "AHEA on the schematic",
+      "scenario": "skopje S02 seed 1",
+      "evidence": "experiments/results/toy_paired_v1/runs.csv",
+      "status": "supported_on_this_sample",
+      "result": "Service rate 1.0, unserved 0.0, rejected plans 0.0.",
+      "limitations": "Schematic network. An alternate bridge remains open. Not a real-city result."
+    },
+    {
+      "claim_id": "C6",
+      "claim": "When the nearer hospital ICU fails and the failure is reported, critical aggregates are diverted and nobody in the medical case is left unplaced.",
+      "comparison": "M01 reported ICU failure",
+      "scenario": "toy M01 on quiet S00 roads",
+      "evidence": "experiments/results/toy_paired_v1/medical.csv",
+      "status": "supported_on_this_sample",
+      "result": "On 30 runs, unmet_medical_demand 0.0, critical_diverted 3.0, medical_demand 9.0.",
+      "limitations": "Two synthetic clinics on the toy graph. Diversion restarts at the origin. Not a hospital operations result."
+    },
+    {
+      "claim_id": "C7",
+      "claim": "When casualties exceed open beds, the excess is unmet and the validator does not accept an over-assignment.",
+      "comparison": "M02 six beds, ten people",
+      "scenario": "toy M02 on quiet S00 roads",
+      "evidence": "experiments/results/toy_paired_v1/medical.csv",
+      "status": "supported_on_this_sample",
+      "result": "On 30 runs, medical_demand 10.0, medical_served 6.0, unmet_medical_demand 4.0, overload_flags 2.0.",
+      "limitations": "The spill from the nearer clinic is labeled diverted because that clinic is the shortest path, not because it failed."
+    },
+    {
+      "claim_id": "C8",
+      "claim": "A reported casualty surge above open beds leaves the overflow unmet, raises an overload flag, and records a stock suggestion that is not a shipment.",
+      "comparison": "M03 base 4 plus a reported surge of 24",
+      "scenario": "toy M03 on quiet S00 roads",
+      "evidence": "experiments/results/toy_paired_v1/medical.csv",
+      "status": "supported_on_this_sample",
+      "result": "On 30 runs, medical_demand 28.0, medical_served 20.0, unmet_medical_demand 8.0, resource_shortages 1.0, suggestion_transfers 1.0.",
+      "limitations": "The suggestion moves synthetic blood units on paper. The medical clock does not execute it. Not a count of real injuries."
+    }
+  ],
+  "sumo_status": "not_run",
+  "disclaimer": "Simulated outcomes under stated assumptions. Not a prediction of injuries, deaths, or real evacuation performance."
+}

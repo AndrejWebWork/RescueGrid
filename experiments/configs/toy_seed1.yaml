@@ -1,0 +1,7 @@
+city: toy
+seeds: [1]
+jitter: false
+families: [S00, S01, S03, S06, S07, S08]
+planners: [b1, b2, b3, b4, ahea]
+output: experiments/results/toy_seed1.csv
+note: One seed. Not a pre-registered holdout.

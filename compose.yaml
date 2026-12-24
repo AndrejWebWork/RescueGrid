@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: rescue
+      POSTGRES_PASSWORD: rescue
+      POSTGRES_DB: rescue
+    ports:
+      - "127.0.0.1:5432:5432"
+  api:
+    build: ./backend
+    environment:
+      RESCUE_BIND: 0.0.0.0
+      RESCUE_PORT: "8017"
+      DATABASE_URL: postgresql+psycopg://rescue:rescue@db:5432/rescue
+      RESCUE_CORS: http://127.0.0.1:4179
+    ports:
+      - "127.0.0.1:8017:8017"
+    depends_on:
+      - db
+  web:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:4179:4179"
+    depends_on:
+      - api

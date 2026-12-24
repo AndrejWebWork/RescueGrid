@@ -1,0 +1,241 @@
+{
+  "name": "toy_paired_v1",
+  "simulation_only": true,
+  "sample_size_note": "Thirty paired seeds on the toy suite. With jitter off, incident times do not depend on the seed; the seed is only the solver seed, so service totals are expected to repeat. Jitter on shifts event ticks by seed % 3, which is three timing patterns, not thirty independent incident processes. Skopje is one schematic seed and is not a second-city holdout. The medical block uses the same thirty seeds on the quiet S00 road exercise and one planner, because casualty routing does not call the evacuation solver. Those seeds are not thirty different casualty processes. Thirty was chosen because a full pass stays local and finishes in about a minute on this graph size; it is not a power calculation.",
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 2027,
+    "block": "paired",
+    "reference": "ahea",
+    "baselines": [
+      "b1",
+      "b2",
+      "b4"
+    ],
+    "metrics": [
+      "service_rate",
+      "unserved_people",
+      "exposure_person_min"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "paired",
+      "city": "toy",
+      "jitter": false,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "families": [
+        "S00",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "planners": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "ahea"
+      ]
+    },
+    {
+      "id": "ablation",
+      "city": "toy",
+      "jitter": false,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "families": [
+        "S01",
+        "S06",
+        "S07"
+      ],
+      "planners": [
+        "ahea",
+        "ahea_no_reserve",
+        "ahea_no_repair",
+        "ahea_no_uncertainty",
+        "ahea_no_access",
+        "b4"
+      ]
+    },
+    {
+      "id": "jitter",
+      "city": "toy",
+      "jitter": true,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "families": [
+        "S01",
+        "S06"
+      ],
+      "planners": [
+        "b1",
+        "b2",
+        "ahea"
+      ]
+    },
+    {
+      "id": "skopje_schematic",
+      "city": "skopje",
+      "jitter": false,
+      "seeds": [
+        1
+      ],
+      "families": [
+        "S00",
+        "S02",
+        "S04",
+        "S08"
+      ],
+      "planners": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "ahea"
+      ]
+    },
+    {
+      "id": "medical",
+      "city": "toy",
+      "jitter": false,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "families": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "planners": [
+        "ahea"
+      ]
+    }
+  ]
+}

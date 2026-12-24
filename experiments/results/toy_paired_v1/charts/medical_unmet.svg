@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" role="img">
+<rect width="100%" height="100%" fill="#101820"/>
+<text x="48" y="24" fill="#f4f7fb" font-family="sans-serif" font-size="16">Unmet medical demand, synthetic cases, median</text>
+<rect x="48.0" y="216.0" width="165.3" height="0.0" fill="#e15a4a"/>
+<text x="48.0" y="236" fill="#c5d2e0" font-size="12" font-family="sans-serif">M01: 0</text>
+<rect x="229.3" y="126.0" width="165.3" height="90.0" fill="#e15a4a"/>
+<text x="229.3" y="236" fill="#c5d2e0" font-size="12" font-family="sans-serif">M02: 4</text>
+<rect x="410.7" y="36.0" width="165.3" height="180.0" fill="#e15a4a"/>
+<text x="410.7" y="236" fill="#c5d2e0" font-size="12" font-family="sans-serif">M03: 8</text>
+<text x="48" y="260" fill="#c5d2e0" font-size="12" font-family="sans-serif">People in the medical case, not the evacuation population. Not a clinical count.</text>
+</svg>

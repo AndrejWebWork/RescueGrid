@@ -1,0 +1,23 @@
+id: skopje-s02
+family: S02
+network: skopje-centar
+seed: 1
+tick_s: 60
+horizon_s: 2400
+note: Schematic earthquake-inspired exercise. Not a ground-motion model. Executable definition is build_skopje_scenario.
+incidents:
+  - id: stone_bridge
+    type: road_closure
+    edges: [e_stone_s__stone_n, e_stone_n__stone_s]
+    effective_at_s: 180
+    report_at_s: 240
+    confidence: 0.9
+    simulation_only: true
+  - id: park_loss
+    type: shelter_capacity_loss
+    shelter: park_hall
+    capacity_factor: 0.3
+    effective_at_s: 420
+    report_at_s: 480
+    confidence: 0.8
+    simulation_only: true
