@@ -1,0 +1,4904 @@
+{
+  "live": false,
+  "note": "One cached sensor list plus one current-reading snapshot. Not a live air-quality feed.",
+  "sensor_count": 164,
+  "reading_count": 277,
+  "sites": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40771061182,
+            42.03900255426
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_60237_141",
+          "type": "20004",
+          "description": "Sensor.community 60237",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.452,
+            41.986
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_10699_244",
+          "type": "20004",
+          "description": "Sensor.community 10699",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.383400684279913,
+            42.01381277078925
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "fefbf9e0-ff44-4b85-b968-2af046c4f4dc",
+          "type": "20004",
+          "description": "Zlokukjani (Sensor Comm.)",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43920672359,
+            41.9799606509
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81984_843",
+          "type": "20004",
+          "description": "Sensor.community 81984",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.47142618476,
+            41.97333621977
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78082_739",
+          "type": "20004",
+          "description": "Sensor.community 78082",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.432309416498622,
+            41.995125019964284
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1fc02db8-38d2-4bb5-a2cb-a72f357d0e51",
+          "type": "3",
+          "description": "Ploshtad",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4463077737499,
+            42.029875457504595
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e1f23667-3ff3-475b-9931-3f4de249b5b8",
+          "type": "6",
+          "description": "Butel 1",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.431869283922524,
+            42.01500829536938
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+          "type": "3",
+          "description": "Chair - Topansko pole",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.486008005107053,
+            41.95402502947285
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "b17885fb-df39-477c-ba24-627edccb3c70",
+          "type": "3",
+          "description": "Pintija - Sasa",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.484215259552002,
+            41.995828195848325
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+          "type": "3",
+          "description": "MZT",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45511072846151,
+            42.00305054051907
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "28070f22-f061-487a-bec9-e5d8ebe8b0cd",
+          "type": "3",
+          "description": "Hemiski Institut",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.38741970062256,
+            42.027618975073544
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "01440b05-255d-4764-be87-bdf135f32289",
+          "type": "6",
+          "description": "Bardovci",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.35350669037686,
+            42.004804509388094
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3791738b-bec6-452e-9aae-5b11a899bfe2",
+          "type": "3",
+          "description": "Hristo Batandziev",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.467853784561157,
+            41.98370716725851
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "bb948861-3fd7-47dd-b986-cb13c9732725",
+          "type": "2",
+          "description": "Biser",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.39364242553711,
+            42.00788313967865
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1a2af884-336b-427d-9b37-fe332557539f",
+          "type": "6",
+          "description": "ProKredit banka",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.446203234042805,
+            42.0214996083633
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+          "type": "3",
+          "description": "Butel 2",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.388757372706504,
+            42.001981658304395
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "fef6bc74-bf86-4874-9531-51b033580379",
+          "type": "3",
+          "description": "Taftalidze 2",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.49814933538,
+            42.00217598748
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_84941_208",
+          "type": "20004",
+          "description": "Sensor.community 84941",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46617687511082,
+            41.98684580602853
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "6c6a9ef6-85f9-45c0-9e01-0c9d2fb87bc2",
+          "type": "3",
+          "description": "Capitol Mall",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.37092458745799,
+            42.00756026916607
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "aad56180-edb5-442d-be63-b8b5f453a56d",
+          "type": "3",
+          "description": "Porta Vlae",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.394638,
+            42.003768
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "cec29ba1-5414-4cf3-bbcc-8ce4db1da5d0",
+          "type": "1",
+          "description": "Aluminka",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.47670132206032,
+            41.98813818917937
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1f5c7035-6c1f-45ee-97f4-0a292b49710a",
+          "type": "3",
+          "description": "Aerodrom Park",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.388,
+            42.028
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_42668_227",
+          "type": "20004",
+          "description": "Bardovci (sensor.comm)",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4408,
+            41.9992
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1005",
+          "type": "0",
+          "description": "MOEPP Rektorat",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.420970178440065,
+            41.98349848493118
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3c286a07-a04d-43d1-907f-e578355f242a",
+          "type": "20004",
+          "description": "Sensor Comm. 83224",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.423720717430115,
+            42.00207919255764
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "bc9f31ea-bf3d-416c-86b5-ecba6e98bb24",
+          "type": "1",
+          "description": "Fontana",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.390253022777493,
+            42.000451388044574
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+          "type": "3",
+          "description": "pazar Taftalidze",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.3858495668044,
+            41.99443944539264
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "560ab70b-7291-48e2-a186-5b3a7cb1b5b9",
+          "type": "3",
+          "description": "Zdanec_41",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.34336181916,
+            42.04261151282
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81888_631",
+          "type": "20004",
+          "description": "Sensor.community 81888",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.472823450282345,
+            41.98284258321098
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+          "type": "3",
+          "description": "Novo Lisiche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45984328352,
+            42.01368973342
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79765_769",
+          "type": "20004",
+          "description": "Sensor.community 79765",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.366037371793425,
+            42.00749898337447
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "768284ed-72be-4c18-b764-1f9de38b365f",
+          "type": "3",
+          "description": "SP Planet",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.35794255883,
+            42.00330562446
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81880_63",
+          "type": "20004",
+          "description": "Sensor.community 81880",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.418,
+            42.006
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81720_819",
+          "type": "20004",
+          "description": "Sensor.community 81720",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4105638594567,
+            42.00019128833774
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e55a51e2-d17a-41b2-b08d-6842a061681b",
+          "type": "20004",
+          "description": "Kairska",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.385660449563975,
+            41.997162962969476
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1587b09d-d0b0-4f46-b05e-d2fb93fc7863",
+          "type": "3",
+          "description": "Replek",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.402708292007443,
+            41.995238146587674
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "66710fdc-cdfc-4bbe-93a8-7e796fb8a88d",
+          "type": "1",
+          "description": "Kozle",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45005624334,
+            41.96305895823
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78110_618",
+          "type": "20004",
+          "description": "Sensor.community 78110",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.54748840258,
+            42.034128574
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79777_78",
+          "type": "20004",
+          "description": "Sensor.community 79777",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.433950662612915,
+            41.979767336029425
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+          "type": "3",
+          "description": "Crniche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.420944534460727,
+            41.98329405479333
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_83224_195",
+          "type": "20004",
+          "description": "Sensor.community 83224",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.416060439743106,
+            41.99918898022106
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "0f10deea-03bc-4a47-ae87-85442140467c",
+          "type": "3",
+          "description": "Univerzalna Sala, Skopje",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.468014792412852,
+            41.98158425458052
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "284e3149-36c7-4ddf-acce-b3de4278e86e",
+          "type": "6",
+          "description": "Biser",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.51336575858,
+            42.027837859
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79775_326",
+          "type": "20004",
+          "description": "Sensor.community 79775",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42924217042,
+            41.99098411078
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82683_723",
+          "type": "20004",
+          "description": "Sensor.community 82683",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.452368216182634,
+            41.9909085594377
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "fe9ef139-3377-41c6-aa22-fe1faf2231ff",
+          "type": "6",
+          "description": "Ostrovo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46786719561,
+            41.98898249066
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_34617_228",
+          "type": "20004",
+          "description": "Sensor.community 34617",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43715590239,
+            42.02384126414
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_52262_801",
+          "type": "20004",
+          "description": "Sensor.community 52262",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.446280162485024,
+            41.981294049462726
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a9cbde66-7bbc-4db0-98a9-7e620de1eb4c",
+          "type": "3",
+          "description": "Mihail Cakov no.9",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46962471306,
+            41.9756583605
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78374_316",
+          "type": "20004",
+          "description": "Sensor.community 78374",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.411976047932182,
+            42.00433891483407
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "10968604-7c7a-4c7b-82a1-937793ac214f",
+          "type": "3",
+          "description": "Karpos1 Sensor",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.3277135184,
+            42.008017762
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81942_280",
+          "type": "20004",
+          "description": "Sensor.community 81942",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4636,
+            42.0036
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1004",
+          "type": "0",
+          "description": "MOEPP Gazibaba",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42603605054,
+            41.99489643006
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82685_644",
+          "type": "20004",
+          "description": "Sensor.community 82685",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40727592632,
+            41.99078403882
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_83413_356",
+          "type": "20004",
+          "description": "Sensor.community 83413",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46911518241,
+            41.96177132211
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78019_564",
+          "type": "20004",
+          "description": "Sensor.community 78019",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.417161729316206,
+            42.00345229620948
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e6658b42-ee46-4f48-ba49-7ab6eaa993c5",
+          "type": "3",
+          "description": "Дебар маало",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.438544653713972,
+            41.97799406601553
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3cc58200-8928-45b2-9a58-f6c862ec99db",
+          "type": "3",
+          "description": "Kisela Voda",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40875654761,
+            42.01288767219
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78164_619",
+          "type": "20004",
+          "description": "Sensor.community 78164",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.49967739824,
+            41.99943596147
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79771_603",
+          "type": "20004",
+          "description": "Sensor.community 79771",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.41431045951,
+            42.00228975559
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78432_137",
+          "type": "20004",
+          "description": "Sensor.community 78432",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.433852549298248,
+            41.96032078166045
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "d077a9e2-7146-43b4-bce8-5926f560ee66",
+          "type": "3",
+          "description": "Nad Teferic Restoranot",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.38,
+            42.0
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_8550_72",
+          "type": "20004",
+          "description": "Vasil Cakalarov (Replek)",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.439444,
+            41.980722
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "0c33bee5-1139-472a-aef7-6d855bc5010d",
+          "type": "3",
+          "description": "Pelagonija",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.410542332458597,
+            42.00553797328588
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+          "type": "4",
+          "description": "Netaville",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45175285317,
+            41.97025864138
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_77790_464",
+          "type": "20004",
+          "description": "Sensor.community 77790",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.32285465486,
+            41.99325809017
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78456_119",
+          "type": "20004",
+          "description": "Sensor.community 78456",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.410187456009414,
+            42.001388942078236
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3d5e32fb-3c41-427f-b6ef-ed19e84026dd",
+          "type": "3",
+          "description": "Simpo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.394552549207702,
+            41.995077177807545
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "10661e7e-e9c5-4e67-a5fa-06cdf6f3e76d",
+          "type": "3",
+          "description": "Kozle 93",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42166167722742,
+            41.996499768834724
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "0e543e25-8bc3-4ce8-adbe-998e0d90e019",
+          "type": "3",
+          "description": "Pestaloci",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.37639045715332,
+            41.99737505577811
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "fc4bfa77-f791-4f93-8c0c-62d8306c599c",
+          "type": "2",
+          "description": "Nerezi",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.461136149901503,
+            42.00260380175356
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "60aa65c6-b7c4-4aae-8769-5dbcba356b5d",
+          "type": "3",
+          "description": "Avtokomanda",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46568688186,
+            41.96590943632
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78021_396",
+          "type": "20004",
+          "description": "Sensor.community 78021",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.36196168551432,
+            42.0038635839722
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "4f4aa1df-d0c1-4aed-8fc9-7499d40a7cb1",
+          "type": "3",
+          "description": "GjorcheUred",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.35066442657,
+            42.008706969
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81853_15",
+          "type": "20004",
+          "description": "Sensor.community 81853",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.44599945018414,
+            41.981194954859966
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "9416fbff-053b-495e-b6aa-6a338a43705b",
+          "type": "3",
+          "description": "Mihail Chakov",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.408206304952124,
+            42.00443139622528
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "7903d37a-a533-49ed-9348-93cd396fe034",
+          "type": "3",
+          "description": "Lab ekoinformatika finki",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.347208023071286,
+            42.00844118361439
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "cfb0a034-6e29-4803-be02-9215dcac17a8",
+          "type": "2",
+          "description": "Gjorche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.38694446,
+            42.00666664
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1003",
+          "type": "0",
+          "description": "MOEPP Karpos",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42767496688523,
+            42.00107311457205
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+          "type": "3",
+          "description": "Pvlada",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.456478536128998,
+            41.97515527046036
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "200cdb67-8dc5-4dcf-ac62-748db636e04e",
+          "type": "2",
+          "description": "11ti Oktomvri",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.396332864215236,
+            42.00413322318752
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "12bea5d2-b3a0-4c69-b970-80c3a9d0cc0b",
+          "type": "3",
+          "description": "Leptokarija",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.490360253381105,
+            41.994662544276025
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "661b61de-e128-4966-ad32-22924713d1d5",
+          "type": "3",
+          "description": "chip za temp",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.442276496883178,
+            41.98835114576103
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a880569d-4dcc-467c-8e51-2610d272ff9c",
+          "type": "3",
+          "description": "Proleche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.370220684203826,
+            42.00456526869432
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+          "type": "3",
+          "description": "Hrom - Gradinka",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42498357763968,
+            42.00283999423688
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+          "type": "20005",
+          "description": "Partizan, Park",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40307843685,
+            41.99924877905
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_61184_835",
+          "type": "20004",
+          "description": "Sensor.community 61184",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.401351,
+            42.004844
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8522a938-db75-4f43-ab3d-450306690e30",
+          "type": "3",
+          "description": "Karpos3",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.454,
+            42.016
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_62788_603",
+          "type": "20004",
+          "description": "Sensor.community 62788",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.371333908484264,
+            41.97797013923417
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3f9a8bfd-d15a-4b2a-8516-81260c25416e",
+          "type": "3",
+          "description": "Gorno Nerezi",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.39289140701294,
+            41.99732721531279
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8d415fa0-77dc-4cb3-8460-a9159800917f",
+          "type": "1",
+          "description": "SD Goce Delchev",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.360527873039242,
+            42.00817013431416
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "b80e5cd2-76cb-40bf-b784-2a0a312e6264",
+          "type": "2",
+          "description": "Gjorche Stanica",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.41935944557,
+            41.98693183788
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78133_229",
+          "type": "20004",
+          "description": "Sensor.community 78133",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.496051878253393,
+            41.999524662697816
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+          "type": "3",
+          "description": "Madzari",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43481969833374,
+            41.960415557926744
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "6380c7cc-df23-4512-ad10-f2b363000579",
+          "type": "2",
+          "description": "Sopishte",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.451233146520536,
+            41.98390993402405
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+          "type": "3",
+          "description": "Ramstore Star Aerodrom",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.416377346204218,
+            42.004552505090906
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8defa36a-62ca-448a-9ffb-5a2848c2dfa0",
+          "type": "3",
+          "description": "Zoo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.408075,
+            42.003309
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "eaae3b5f-bd71-46f9-85d5-8d3a19c96322",
+          "type": "1",
+          "description": "Karposh 2",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.51172508486,
+            42.01211238031
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79773_456",
+          "type": "20004",
+          "description": "Sensor.community 79773",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4095544567309,
+            42.033929104624065
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "59c15198-7ba8-45af-aac4-5b3d1560fd81",
+          "type": "3",
+          "description": "Vizbegovo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4260686771,
+            41.98998231179
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78370_972",
+          "type": "20004",
+          "description": "Sensor.community 78370",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.33677707985,
+            42.00823982748
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_81855_345",
+          "type": "20004",
+          "description": "Sensor.community 81855",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.47968416117,
+            41.97043288447
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82707_917",
+          "type": "20004",
+          "description": "Sensor.community 82707",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46189414663,
+            41.9658225112
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_77844_828",
+          "type": "20004",
+          "description": "Sensor.community 77844",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.436740013339076,
+            41.98360299216671
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "ec3d4365-75cb-4db8-97ee-2d98611eb46a",
+          "type": "3",
+          "description": "Sampionche WiFi v2",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.37870805408397,
+            42.00957170583352
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "828216b2-a2a2-4c65-a01f-8c09fa25d25d",
+          "type": "20004",
+          "description": "/",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.460917438842838,
+            41.99121779203818
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "c20bad80-dddd-4988-974b-f377565e3572",
+          "type": "6",
+          "description": "ASNOM 8",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.37988980083543,
+            42.03178109607825
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+          "type": "3",
+          "description": "Bardovci",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.477023,
+            41.982045
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "c6424b37-1d84-4ccf-831e-512f1bcf19a4",
+          "type": "3",
+          "description": "Novo Lisice",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.402838605306403,
+            41.99421302266008
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "ece5f5f1-a572-4b6d-b5ce-54080e6b5845",
+          "type": "3",
+          "description": "Djumajska X Bradforska",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43674941361875,
+            41.98845866620687
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "28dc8a2f-834a-4aa9-aef0-37a7935aeaa7",
+          "type": "6",
+          "description": "Bilna",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.451932847350726,
+            41.98874591491684
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "68538f26-664b-430b-a30e-162ad38c32b7",
+          "type": "3",
+          "description": "TC Skopjanka",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.35250452673,
+            42.02360504614
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78662_610",
+          "type": "20004",
+          "description": "Sensor.community 78662",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.44513139126384,
+            41.993498532663594
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+          "type": "3",
+          "description": "Madjir Maalo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.394698071880132,
+            42.00254028588006
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e6e3bf19-1cbc-4895-b303-2e3c9475a528",
+          "type": "6",
+          "description": "Ul. Helsinki",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.41867561881,
+            41.98295490537
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_77125_71",
+          "type": "20004",
+          "description": "Sensor.community 77125",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45875573158264,
+            42.01313055226713
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+          "type": "3",
+          "description": "Zhelezara",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.356,
+            42.022
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78308_493",
+          "type": "20004",
+          "description": "Sensor.community 78308",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.423611,
+            41.99249998
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1000",
+          "type": "0",
+          "description": "MOEPP Centar",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42288165134798,
+            41.951142908592715
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a6f0822c-acc2-4245-b3a9-2151aa9e3299",
+          "type": "3",
+          "description": "Sopishte Pod Opshtinata",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.30750521086,
+            41.98213013003
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78464_424",
+          "type": "20004",
+          "description": "Sensor.community 78464",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.55898388941,
+            41.96446175889
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79769_666",
+          "type": "20004",
+          "description": "Sensor.community 79769",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.535782917987717,
+            41.948683572469534
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8565090e-aa71-445a-ad60-973d96b97e0d",
+          "type": "3",
+          "description": "Dolno Lisice",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.446449756622314,
+            42.029938091462924
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3d7bd712-24a9-482c-b387-a8168b12d3f4",
+          "type": "6",
+          "description": "Butel 1",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.422148942947388,
+            41.98646649902601
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "5f718e32-5491-4c3c-98ff-45dc9e287df4",
+          "type": "1",
+          "description": "Vodno",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.34326786835947,
+            42.029850425889705
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "d46ddb51-9b1d-4590-b2ef-d3761d0898cc",
+          "type": "3",
+          "description": "Volkovo",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.464638382655988,
+            41.976170957444516
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a6097d36-4d83-4b51-a018-2eb6aa3c16a4",
+          "type": "3",
+          "description": "Lisiche, sproti Krstot",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43476663670465,
+            41.98313146067192
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8a855889-8853-4777-a0e4-107cf78ab550",
+          "type": "3",
+          "description": "Shampionche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.44822075978,
+            41.95878108729
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78017_881",
+          "type": "20004",
+          "description": "Sensor.community 78017",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.406685097048083,
+            41.99620706538864
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e1b76485-5f40-4e91-af09-86ce9099919b",
+          "type": "3",
+          "description": "Homaks",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.413952752339696,
+            41.98748576673061
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "7b9efe93-d604-4d6c-b2da-04c0b8882292",
+          "type": "3",
+          "description": "Vodno",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.425465361933103,
+            41.981056714489284
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8a759ac2-fd2e-4513-b1e9-9e8de8694153",
+          "type": "20004",
+          "description": "Sensor Comm. 85334",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.41833702226,
+            41.99596990926
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_39544_399",
+          "type": "20004",
+          "description": "Sensor.community 39544",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.38949046062731,
+            42.0069378418451
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "b7a2cc4f-f63f-464f-9db4-1cb8955be2fa",
+          "type": "3",
+          "description": "K4-Citymall",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.426850013684437,
+            41.993971648184434
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "0a058579-12c9-47be-971b-607198002d3b",
+          "type": "3",
+          "description": "Centar-Beko",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40919923782,
+            42.00217765684
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_64865_521",
+          "type": "20004",
+          "description": "Sensor.community 64865",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.464,
+            42.0
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82703_642",
+          "type": "20004",
+          "description": "Sensor.community 82703",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.4419886164773,
+            41.97811974299022
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "c364c259-c01c-4ae7-b1d3-dde42e56c196",
+          "type": "6",
+          "description": "Sendvicara Kuzum KV",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.427631865487424,
+            41.98551450320396
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "30db768b-8b5d-4d47-91e8-1f6ccc28e5fe",
+          "type": "3",
+          "description": "Test",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.489890339232836,
+            41.97936406779
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "bb32cbe7-0391-463c-9716-d37930d1f567",
+          "type": "3",
+          "description": "Lisiche",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.385693210261966,
+            42.00538209603325
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "71709437-ec5b-40e4-ad53-157909a384be",
+          "type": "3",
+          "description": "Antiko",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.468077392527427,
+            41.987585130440756
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+          "type": "3",
+          "description": "Capitol",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42431080341339,
+            41.99752256365312
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "e7a05c01-1d5c-479a-a5a5-419f28cebeef",
+          "type": "1",
+          "description": "Izlet",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.47,
+            41.9783
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "1001",
+          "type": "0",
+          "description": "MOEPP Lisice",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.40783744425714,
+            42.03883771211458
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+          "type": "3",
+          "description": "Vizbegovo 3",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.41464805833456,
+            42.0026784761937
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "657c2651-0b34-42dd-87d7-e4af7ee1f01d",
+          "type": "3",
+          "description": "Revelapps",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.322,
+            42.04
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_84687_383",
+          "type": "20004",
+          "description": "Sensor.community 84687",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42275119088699,
+            41.99144106866676
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "d23d40cf-ea46-4791-99d5-ab0874246448",
+          "type": "3",
+          "description": "Majka Tereza 5",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.470895008091407,
+            41.97386690294742
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "541ffef0-4f3a-4b7f-9673-e6486d543455",
+          "type": "6",
+          "description": "Naselba Lisice",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46637159167,
+            42.00291476025
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_79763_619",
+          "type": "20004",
+          "description": "Sensor.community 79763",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.456481,
+            41.987726
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8ad9e315-0e23-4dc0-a26f-ba5a17d4d7ed",
+          "type": "1",
+          "description": "Aerodrom",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45537849516,
+            41.99650068462
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82724_611",
+          "type": "20004",
+          "description": "Sensor.community 82724",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.425357,
+            41.999495
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "f1b3d48c-c8ae-411e-9bd9-6ab057600709",
+          "type": "3",
+          "description": "Intertec.io",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.476,
+            41.978
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_20701_157",
+          "type": "20004",
+          "description": "Lisice (sensor.comm)",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.452,
+            42.0
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_80225_313",
+          "type": "20004",
+          "description": "Sensor.community 80225",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.410497633676524,
+            41.991122268024824
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+          "type": "3",
+          "description": "SCTM - ul. Kapishtec",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.46277764245,
+            41.97042805477
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_78188_661",
+          "type": "20004",
+          "description": "Sensor.community 78188",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.45628361301,
+            41.97079415832
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_77849_684",
+          "type": "20004",
+          "description": "Sensor.community 77849",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.37393900193,
+            42.00106426959
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_82681_781",
+          "type": "20004",
+          "description": "Sensor.community 82681",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.414543354423493,
+            41.987661208718606
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "3568aa20-235a-408c-861b-279c9f4d7709",
+          "type": "6",
+          "description": "Vodno kaj pretsedatelkata",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.424585225287895,
+            41.99729395121805
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "089aa02d-203e-4462-a395-b7dd86692480",
+          "type": "6",
+          "description": "IzletKafe",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.445739440513908,
+            41.988856892800186
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+          "type": "3",
+          "description": "Michurin",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.43859893084,
+            41.97777738935
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "sensor_dev_51158_685",
+          "type": "20004",
+          "description": "Sensor.community 51158",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            21.42481055593436,
+            41.998505774639284
+          ]
+        },
+        "properties": {
+          "kind": "pulse-eco",
+          "sensor_id": "8c5db228-0f2c-4bb5-9141-ac8b5e7f6c8a",
+          "type": "3",
+          "description": "Soboren Hram",
+          "source": "pulse.eco Skopje",
+          "live": false
+        }
+      }
+    ]
+  },
+  "snapshot": [
+    {
+      "sensorId": "1004",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "no2",
+      "position": "42.0036,21.4636",
+      "value": "27"
+    },
+    {
+      "sensorId": "1002",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "no2",
+      "position": "41.9875,21.6525",
+      "value": "2"
+    },
+    {
+      "sensorId": "1001",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "no2",
+      "position": "41.9783,21.47",
+      "value": "34"
+    },
+    {
+      "sensorId": "1000",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "no2",
+      "position": "41.99249998,21.4236110",
+      "value": "21"
+    },
+    {
+      "sensorId": "1004",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "o3",
+      "position": "42.0036,21.4636",
+      "value": "4"
+    },
+    {
+      "sensorId": "1003",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "o3",
+      "position": "42.00666664,21.38694446",
+      "value": "30"
+    },
+    {
+      "sensorId": "1002",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "o3",
+      "position": "41.9875,21.6525",
+      "value": "54"
+    },
+    {
+      "sensorId": "1000",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "o3",
+      "position": "41.99249998,21.4236110",
+      "value": "27"
+    },
+    {
+      "sensorId": "sensor_dev_78308_493",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.022,21.356",
+      "value": "5"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "pm25",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "9"
+    },
+    {
+      "sensorId": "sensor_dev_62788_603",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.016,21.454",
+      "value": "2"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "pm25",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "10"
+    },
+    {
+      "sensorId": "a6f0822c-acc2-4245-b3a9-2151aa9e3299",
+      "stamp": "2026-12-24T23:04:52Z",
+      "type": "pm25",
+      "position": "41.951142908592715,21.42288165134798",
+      "value": "3"
+    },
+    {
+      "sensorId": "sensor_dev_78164_619",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.01288767219,21.40875654761",
+      "value": "4"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "pm25",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "2"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "pm25",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "3"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "pm25",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "1"
+    },
+    {
+      "sensorId": "541ffef0-4f3a-4b7f-9673-e6486d543455",
+      "stamp": "2026-12-24T23:00:15Z",
+      "type": "pm25",
+      "position": "41.97386690294742,21.470895008091407",
+      "value": "26"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "pm25",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "2"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pm25",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "11"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "pm25",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "3"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "pm25",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "3"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "pm25",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "2"
+    },
+    {
+      "sensorId": "sensor_dev_80193_378",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.072,21.504",
+      "value": "11"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "pm25",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "4"
+    },
+    {
+      "sensorId": "sensor_dev_78662_610",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.02360504614,21.35250452673",
+      "value": "3"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "pm25",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "4"
+    },
+    {
+      "sensorId": "sensor_dev_20701_157",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "41.978,21.476",
+      "value": "3"
+    },
+    {
+      "sensorId": "756cc065-dc00-4558-9195-582c527de537",
+      "stamp": "2026-12-24T23:04:26Z",
+      "type": "pm25",
+      "position": "41.93757034466266,21.617401059813652",
+      "value": "7"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "pm25",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "3"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pm25",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "5"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "pm25",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "3"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "pm25",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "4"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "pm25",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "10"
+    },
+    {
+      "sensorId": "8a759ac2-fd2e-4513-b1e9-9e8de8694153",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "41.981056714489284,21.425465361933103",
+      "value": "2"
+    },
+    {
+      "sensorId": "sensor_dev_80195_553",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.05,21.516",
+      "value": "14"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "pm25",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "6"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "pm25",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "5"
+    },
+    {
+      "sensorId": "1000",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm25",
+      "position": "41.99249998,21.4236110",
+      "value": "13"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "pm25",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "2"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "pm25",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "4"
+    },
+    {
+      "sensorId": "7e78f939-b68e-4294-ab57-8fd607ecd050",
+      "stamp": "2026-12-24T23:04:41Z",
+      "type": "pm25",
+      "position": "42.11102052940963,21.44219077861561",
+      "value": "3"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "pm25",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "3"
+    },
+    {
+      "sensorId": "fefbf9e0-ff44-4b85-b968-2af046c4f4dc",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "42.01381277078925,21.383400684279913",
+      "value": "5"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "pm25",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "3"
+    },
+    {
+      "sensorId": "ab72fa65-3ef3-43e7-9d67-2092510812cd",
+      "stamp": "2026-12-24T23:11:01Z",
+      "type": "pm25",
+      "position": "41.94711318700984,21.393320229661214",
+      "value": "2"
+    },
+    {
+      "sensorId": "sensor_dev_78082_739",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "41.97333621977,21.47142618476",
+      "value": "4"
+    },
+    {
+      "sensorId": "b79604bb-0bea-454f-a474-849156e418ea",
+      "stamp": "2026-12-24T23:06:48Z",
+      "type": "pm25",
+      "position": "41.934689175939155,21.527361273765564",
+      "value": "5"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "pm25",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "2"
+    },
+    {
+      "sensorId": "sensor_dev_78844_374",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "50.854,2.86",
+      "value": "0"
+    },
+    {
+      "sensorId": "200cdb67-8dc5-4dcf-ac62-748db636e04e",
+      "stamp": "2026-12-24T23:03:44Z",
+      "type": "pm25",
+      "position": "41.97515527046036,21.456478536128998",
+      "value": "4"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "pm25",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "3"
+    },
+    {
+      "sensorId": "sensor_dev_61184_835",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm25",
+      "position": "41.99924877905,21.40307843685",
+      "value": "4"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "pm25",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "3"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "pm25",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "3"
+    },
+    {
+      "sensorId": "1004",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm25",
+      "position": "42.0036,21.4636",
+      "value": "21"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "pm25",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "1"
+    },
+    {
+      "sensorId": "1003",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm25",
+      "position": "42.00666664,21.38694446",
+      "value": "12"
+    },
+    {
+      "sensorId": "1002",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm25",
+      "position": "41.9875,21.6525",
+      "value": "11"
+    },
+    {
+      "sensorId": "59c15198-7ba8-45af-aac4-5b3d1560fd81",
+      "stamp": "2026-12-24T23:05:38Z",
+      "type": "pm25",
+      "position": "42.033929104624065,21.4095544567309",
+      "value": "7"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "pm25",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "3"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "pm25",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "4"
+    },
+    {
+      "sensorId": "8defa36a-62ca-448a-9ffb-5a2848c2dfa0",
+      "stamp": "2026-12-24T23:02:57Z",
+      "type": "pm25",
+      "position": "42.004552505090906,21.416377346204218",
+      "value": "4"
+    },
+    {
+      "sensorId": "sensor_dev_78308_493",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.022,21.356",
+      "value": "8"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "pm10",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "9"
+    },
+    {
+      "sensorId": "sensor_dev_62788_603",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.016,21.454",
+      "value": "3"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "pm10",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "17"
+    },
+    {
+      "sensorId": "a6f0822c-acc2-4245-b3a9-2151aa9e3299",
+      "stamp": "2026-12-24T23:04:52Z",
+      "type": "pm10",
+      "position": "41.951142908592715,21.42288165134798",
+      "value": "5"
+    },
+    {
+      "sensorId": "sensor_dev_78164_619",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.01288767219,21.40875654761",
+      "value": "6"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "pm10",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "3"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "pm10",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "5"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "pm10",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "3"
+    },
+    {
+      "sensorId": "541ffef0-4f3a-4b7f-9673-e6486d543455",
+      "stamp": "2026-12-24T23:00:15Z",
+      "type": "pm10",
+      "position": "41.97386690294742,21.470895008091407",
+      "value": "26"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "pm10",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "3"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pm10",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "11"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "pm10",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "6"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "pm10",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "6"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "pm10",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "2"
+    },
+    {
+      "sensorId": "sensor_dev_80193_378",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.072,21.504",
+      "value": "19"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "pm10",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "6"
+    },
+    {
+      "sensorId": "sensor_dev_78662_610",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.02360504614,21.35250452673",
+      "value": "8"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "pm10",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "5"
+    },
+    {
+      "sensorId": "sensor_dev_20701_157",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "41.978,21.476",
+      "value": "5"
+    },
+    {
+      "sensorId": "756cc065-dc00-4558-9195-582c527de537",
+      "stamp": "2026-12-24T23:04:26Z",
+      "type": "pm10",
+      "position": "41.93757034466266,21.617401059813652",
+      "value": "15"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "pm10",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "6"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pm10",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "9"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "pm10",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "7"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "pm10",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "7"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "pm10",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "21"
+    },
+    {
+      "sensorId": "8a759ac2-fd2e-4513-b1e9-9e8de8694153",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "41.981056714489284,21.425465361933103",
+      "value": "3"
+    },
+    {
+      "sensorId": "sensor_dev_80195_553",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.05,21.516",
+      "value": "24"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "pm10",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "6"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "pm10",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "20"
+    },
+    {
+      "sensorId": "1000",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm10",
+      "position": "41.99249998,21.4236110",
+      "value": "20"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "pm10",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "3"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "pm10",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "4"
+    },
+    {
+      "sensorId": "7e78f939-b68e-4294-ab57-8fd607ecd050",
+      "stamp": "2026-12-24T23:04:41Z",
+      "type": "pm10",
+      "position": "42.11102052940963,21.44219077861561",
+      "value": "9"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "pm10",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "6"
+    },
+    {
+      "sensorId": "fefbf9e0-ff44-4b85-b968-2af046c4f4dc",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "42.01381277078925,21.383400684279913",
+      "value": "10"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "pm10",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "6"
+    },
+    {
+      "sensorId": "ab72fa65-3ef3-43e7-9d67-2092510812cd",
+      "stamp": "2026-12-24T23:11:01Z",
+      "type": "pm10",
+      "position": "41.94711318700984,21.393320229661214",
+      "value": "3"
+    },
+    {
+      "sensorId": "sensor_dev_78082_739",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "41.97333621977,21.47142618476",
+      "value": "8"
+    },
+    {
+      "sensorId": "b79604bb-0bea-454f-a474-849156e418ea",
+      "stamp": "2026-12-24T23:06:48Z",
+      "type": "pm10",
+      "position": "41.934689175939155,21.527361273765564",
+      "value": "6"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "pm10",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "3"
+    },
+    {
+      "sensorId": "sensor_dev_78844_374",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "50.854,2.86",
+      "value": "0"
+    },
+    {
+      "sensorId": "200cdb67-8dc5-4dcf-ac62-748db636e04e",
+      "stamp": "2026-12-24T23:03:44Z",
+      "type": "pm10",
+      "position": "41.97515527046036,21.456478536128998",
+      "value": "7"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "pm10",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "5"
+    },
+    {
+      "sensorId": "sensor_dev_61184_835",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "pm10",
+      "position": "41.99924877905,21.40307843685",
+      "value": "7"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "pm10",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "5"
+    },
+    {
+      "sensorId": "1005",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm10",
+      "position": "41.9992,21.4408",
+      "value": "51"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "pm10",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "6"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "pm10",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "1"
+    },
+    {
+      "sensorId": "1003",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm10",
+      "position": "42.00666664,21.38694446",
+      "value": "11"
+    },
+    {
+      "sensorId": "1002",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm10",
+      "position": "41.9875,21.6525",
+      "value": "15"
+    },
+    {
+      "sensorId": "1001",
+      "stamp": "2026-12-24T21:30:00Z",
+      "type": "pm10",
+      "position": "41.9783,21.47",
+      "value": "19"
+    },
+    {
+      "sensorId": "59c15198-7ba8-45af-aac4-5b3d1560fd81",
+      "stamp": "2026-12-24T23:05:38Z",
+      "type": "pm10",
+      "position": "42.033929104624065,21.4095544567309",
+      "value": "11"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "pm10",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "4"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "pm10",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "6"
+    },
+    {
+      "sensorId": "8defa36a-62ca-448a-9ffb-5a2848c2dfa0",
+      "stamp": "2026-12-24T23:02:57Z",
+      "type": "pm10",
+      "position": "42.004552505090906,21.416377346204218",
+      "value": "8"
+    },
+    {
+      "sensorId": "ec3d4365-75cb-4db8-97ee-2d98611eb46a",
+      "stamp": "2026-12-24T23:06:36Z",
+      "type": "temperature",
+      "position": "41.98360299216671,21.436740013339076",
+      "value": "7"
+    },
+    {
+      "sensorId": "sensor_dev_78308_493",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "42.022,21.356",
+      "value": "6"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "temperature",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "9"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "temperature",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "9"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "temperature",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "7"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "temperature",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "6"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "temperature",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "12"
+    },
+    {
+      "sensorId": "sensor_dev_62788_603",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "42.016,21.454",
+      "value": "7"
+    },
+    {
+      "sensorId": "ece5f5f1-a572-4b6d-b5ce-54080e6b5845",
+      "stamp": "2026-12-24T23:05:29Z",
+      "type": "temperature",
+      "position": "41.99421302266008,21.402838605306403",
+      "value": "7"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "temperature",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "8"
+    },
+    {
+      "sensorId": "7e78f939-b68e-4294-ab57-8fd607ecd050",
+      "stamp": "2026-12-24T23:04:41Z",
+      "type": "temperature",
+      "position": "42.11102052940963,21.44219077861561",
+      "value": "3"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "temperature",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "9"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "temperature",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "6"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "temperature",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "12"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "temperature",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "8"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "temperature",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "6"
+    },
+    {
+      "sensorId": "ab72fa65-3ef3-43e7-9d67-2092510812cd",
+      "stamp": "2026-12-24T23:11:01Z",
+      "type": "temperature",
+      "position": "41.94711318700984,21.393320229661214",
+      "value": "5"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "temperature",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "7"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "temperature",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "8"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "temperature",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "7"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "temperature",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "8"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "temperature",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "9"
+    },
+    {
+      "sensorId": "sensor_dev_78082_739",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "41.97333621977,21.47142618476",
+      "value": "6"
+    },
+    {
+      "sensorId": "b79604bb-0bea-454f-a474-849156e418ea",
+      "stamp": "2026-12-24T23:06:48Z",
+      "type": "temperature",
+      "position": "41.934689175939155,21.527361273765564",
+      "value": "9"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "temperature",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "6"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "temperature",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "6"
+    },
+    {
+      "sensorId": "sensor_dev_84941_208",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "42.00217598748,21.49814933538",
+      "value": "7"
+    },
+    {
+      "sensorId": "sensor_dev_78844_374",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "50.854,2.86",
+      "value": "18"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "temperature",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "8"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "temperature",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "8"
+    },
+    {
+      "sensorId": "sensor_dev_20701_157",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "41.978,21.476",
+      "value": "16"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "temperature",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "8"
+    },
+    {
+      "sensorId": "756cc065-dc00-4558-9195-582c527de537",
+      "stamp": "2026-12-24T23:04:26Z",
+      "type": "temperature",
+      "position": "41.93757034466266,21.617401059813652",
+      "value": "7"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "temperature",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "8"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "temperature",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "8"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "temperature",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "9"
+    },
+    {
+      "sensorId": "sensor_dev_39548_976",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "temperature",
+      "position": "41.94484875825,21.40201767294",
+      "value": "4"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "temperature",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "9"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "temperature",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "6"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "temperature",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "11"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "temperature",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "11"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "temperature",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "4"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "temperature",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "7"
+    },
+    {
+      "sensorId": "ec3d4365-75cb-4db8-97ee-2d98611eb46a",
+      "stamp": "2026-12-24T23:06:36Z",
+      "type": "humidity",
+      "position": "41.98360299216671,21.436740013339076",
+      "value": "57"
+    },
+    {
+      "sensorId": "sensor_dev_78308_493",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "42.022,21.356",
+      "value": "60"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "humidity",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "50"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "humidity",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "58"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "humidity",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "71"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "humidity",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "73"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "humidity",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "55"
+    },
+    {
+      "sensorId": "sensor_dev_62788_603",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "42.016,21.454",
+      "value": "70"
+    },
+    {
+      "sensorId": "ece5f5f1-a572-4b6d-b5ce-54080e6b5845",
+      "stamp": "2026-12-24T23:05:29Z",
+      "type": "humidity",
+      "position": "41.99421302266008,21.402838605306403",
+      "value": "54"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "humidity",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "59"
+    },
+    {
+      "sensorId": "7e78f939-b68e-4294-ab57-8fd607ecd050",
+      "stamp": "2026-12-24T22:49:10Z",
+      "type": "humidity",
+      "position": "42.11102052940963,21.44219077861561",
+      "value": "99"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "humidity",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "59"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "humidity",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "63"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "humidity",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "40"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "humidity",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "62"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "humidity",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "63"
+    },
+    {
+      "sensorId": "ab72fa65-3ef3-43e7-9d67-2092510812cd",
+      "stamp": "2026-12-24T23:11:01Z",
+      "type": "humidity",
+      "position": "41.94711318700984,21.393320229661214",
+      "value": "63"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "humidity",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "57"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "humidity",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "56"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "humidity",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "59"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "humidity",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "58"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "humidity",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "49"
+    },
+    {
+      "sensorId": "sensor_dev_78082_739",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "41.97333621977,21.47142618476",
+      "value": "70"
+    },
+    {
+      "sensorId": "b79604bb-0bea-454f-a474-849156e418ea",
+      "stamp": "2026-12-24T23:06:48Z",
+      "type": "humidity",
+      "position": "41.934689175939155,21.527361273765564",
+      "value": "54"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "humidity",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "66"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "humidity",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "67"
+    },
+    {
+      "sensorId": "sensor_dev_84941_208",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "42.00217598748,21.49814933538",
+      "value": "73"
+    },
+    {
+      "sensorId": "sensor_dev_78844_374",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "50.854,2.86",
+      "value": "77"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "humidity",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "55"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "humidity",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "61"
+    },
+    {
+      "sensorId": "sensor_dev_20701_157",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "41.978,21.476",
+      "value": "76"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "humidity",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "58"
+    },
+    {
+      "sensorId": "756cc065-dc00-4558-9195-582c527de537",
+      "stamp": "2026-12-24T23:04:26Z",
+      "type": "humidity",
+      "position": "41.93757034466266,21.617401059813652",
+      "value": "73"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "humidity",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "67"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "humidity",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "59"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "humidity",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "55"
+    },
+    {
+      "sensorId": "sensor_dev_39548_976",
+      "stamp": "2026-12-24T23:00:00Z",
+      "type": "humidity",
+      "position": "41.94484875825,21.40201767294",
+      "value": "75"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "humidity",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "48"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "humidity",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "66"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "humidity",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "43"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "humidity",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "47"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "humidity",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "72"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "humidity",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "66"
+    },
+    {
+      "sensorId": "ec3d4365-75cb-4db8-97ee-2d98611eb46a",
+      "stamp": "2026-12-24T23:06:36Z",
+      "type": "pressure",
+      "position": "41.98360299216671,21.436740013339076",
+      "value": "987"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "pressure",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "987"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "pressure",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "989"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "pressure",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "985"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "pressure",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "985"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "pressure",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "982"
+    },
+    {
+      "sensorId": "ece5f5f1-a572-4b6d-b5ce-54080e6b5845",
+      "stamp": "2026-12-24T23:05:29Z",
+      "type": "pressure",
+      "position": "41.99421302266008,21.402838605306403",
+      "value": "987"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "pressure",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "988"
+    },
+    {
+      "sensorId": "7e78f939-b68e-4294-ab57-8fd607ecd050",
+      "stamp": "2026-12-24T23:04:41Z",
+      "type": "pressure",
+      "position": "42.11102052940963,21.44219077861561",
+      "value": "950"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "pressure",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "985"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "pressure",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "982"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "pressure",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "987"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "pressure",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "986"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "pressure",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "988"
+    },
+    {
+      "sensorId": "ab72fa65-3ef3-43e7-9d67-2092510812cd",
+      "stamp": "2026-12-24T23:11:01Z",
+      "type": "pressure",
+      "position": "41.94711318700984,21.393320229661214",
+      "value": "940"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "pressure",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "987"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pressure",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "987"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "pressure",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "987"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "pressure",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "983"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "pressure",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "988"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "pressure",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "989"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "pressure",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "983"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "pressure",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "987"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "pressure",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "984"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "pressure",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "988"
+    },
+    {
+      "sensorId": "756cc065-dc00-4558-9195-582c527de537",
+      "stamp": "2026-12-24T23:04:26Z",
+      "type": "pressure",
+      "position": "41.93757034466266,21.617401059813652",
+      "value": "991"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "pressure",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "983"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "pressure",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "987"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "pressure",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "971"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "pressure",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "986"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "pressure",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "986"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "pressure",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "985"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "pressure",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "987"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "pressure",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "943"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "pressure",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "989"
+    },
+    {
+      "sensorId": "ec3d4365-75cb-4db8-97ee-2d98611eb46a",
+      "stamp": "2026-12-24T23:06:36Z",
+      "type": "noise_dba",
+      "position": "41.98360299216671,21.436740013339076",
+      "value": "68"
+    },
+    {
+      "sensorId": "c20bad80-dddd-4988-974b-f377565e3572",
+      "stamp": "2026-12-24T23:02:59Z",
+      "type": "noise_dba",
+      "position": "41.99121779203818,21.460917438842838",
+      "value": "64"
+    },
+    {
+      "sensorId": "a52857b4-3d12-4520-92e5-b54f1e367ca6",
+      "stamp": "2026-12-24T23:04:55Z",
+      "type": "noise_dba",
+      "position": "42.00283999423688,21.42498357763968",
+      "value": "42"
+    },
+    {
+      "sensorId": "f9e27604-2715-4ec3-ac6c-e3385e29590c",
+      "stamp": "2026-12-24T23:02:32Z",
+      "type": "noise_dba",
+      "position": "42.0214996083633,21.446203234042805",
+      "value": "57"
+    },
+    {
+      "sensorId": "52546b6e-77bf-40f8-b0e5-6e54d7947e9f",
+      "stamp": "2026-12-24T23:06:59Z",
+      "type": "noise_dba",
+      "position": "42.01500829536938,21.431869283922524",
+      "value": "68"
+    },
+    {
+      "sensorId": "7c497bfd-36b6-4eed-9172-37fd70f17c48",
+      "stamp": "2026-12-24T23:11:15Z",
+      "type": "noise_dba",
+      "position": "42.01313055226713,21.45875573158264",
+      "value": "43"
+    },
+    {
+      "sensorId": "ece5f5f1-a572-4b6d-b5ce-54080e6b5845",
+      "stamp": "2026-12-24T23:05:29Z",
+      "type": "noise_dba",
+      "position": "41.99421302266008,21.402838605306403",
+      "value": "53"
+    },
+    {
+      "sensorId": "f2c2ae38-27f3-4b98-a3a2-afce870b164e",
+      "stamp": "2026-12-24T23:11:52Z",
+      "type": "noise_dba",
+      "position": "41.94143946567824,21.520919411765377",
+      "value": "39"
+    },
+    {
+      "sensorId": "a6f0822c-acc2-4245-b3a9-2151aa9e3299",
+      "stamp": "2026-12-24T23:04:52Z",
+      "type": "noise_dba",
+      "position": "41.951142908592715,21.42288165134798",
+      "value": "61"
+    },
+    {
+      "sensorId": "e8f40d77-e88e-44e9-b99b-916e239ab1f2",
+      "stamp": "2026-12-24T23:02:45Z",
+      "type": "noise_dba",
+      "position": "42.00553797328588,21.410542332458597",
+      "value": "69"
+    },
+    {
+      "sensorId": "f3c9933e-0077-4408-8a0a-3392e91e1f23",
+      "stamp": "2026-12-24T23:05:16Z",
+      "type": "noise_dba",
+      "position": "42.03178109607825,21.37988980083543",
+      "value": "36"
+    },
+    {
+      "sensorId": "35bdd494-5395-4ac5-b7b9-05b82c9b6acd",
+      "stamp": "2026-12-24T23:11:24Z",
+      "type": "noise_dba",
+      "position": "41.98390993402405,21.451233146520536",
+      "value": "68"
+    },
+    {
+      "sensorId": "01cf1cec-bf2d-41b3-8cd5-e8bd720f01b4",
+      "stamp": "2026-12-24T23:00:44Z",
+      "type": "noise_dba",
+      "position": "41.993498532663594,21.44513139126384",
+      "value": "48"
+    },
+    {
+      "sensorId": "2c275060-799f-46c9-a2eb-fc613c4b4ff6",
+      "stamp": "2026-12-24T23:12:12Z",
+      "type": "noise_dba",
+      "position": "42.00107311457205,21.42767496688523",
+      "value": "48"
+    },
+    {
+      "sensorId": "541ffef0-4f3a-4b7f-9673-e6486d543455",
+      "stamp": "2026-12-24T23:00:15Z",
+      "type": "noise_dba",
+      "position": "41.97386690294742,21.470895008091407",
+      "value": "58"
+    },
+    {
+      "sensorId": "d23d40cf-ea46-4791-99d5-ab0874246448",
+      "stamp": "2026-12-24T23:09:27Z",
+      "type": "noise_dba",
+      "position": "41.99144106866676,21.42275119088699",
+      "value": "54"
+    },
+    {
+      "sensorId": "089aa02d-203e-4462-a395-b7dd86692480",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "noise_dba",
+      "position": "41.99729395121805,21.424585225287895",
+      "value": "70"
+    },
+    {
+      "sensorId": "cf22ad10-aa16-4275-9d05-1830c16ec312",
+      "stamp": "2026-12-24T23:13:41Z",
+      "type": "noise_dba",
+      "position": "42.000451388044574,21.390253022777493",
+      "value": "68"
+    },
+    {
+      "sensorId": "24eaebc2-ca62-49ff-8b22-880bc131b69f",
+      "stamp": "2026-12-24T23:11:08Z",
+      "type": "noise_dba",
+      "position": "41.979767336029425,21.433950662612915",
+      "value": "45"
+    },
+    {
+      "sensorId": "0f10deea-03bc-4a47-ae87-85442140467c",
+      "stamp": "2026-12-24T23:14:04Z",
+      "type": "noise_dba",
+      "position": "41.99918898022106,21.416060439743106",
+      "value": "68"
+    },
+    {
+      "sensorId": "b79604bb-0bea-454f-a474-849156e418ea",
+      "stamp": "2026-12-24T23:06:48Z",
+      "type": "noise_dba",
+      "position": "41.934689175939155,21.527361273765564",
+      "value": "30"
+    },
+    {
+      "sensorId": "11888f3a-bc5e-4a0c-9f27-702984decedf",
+      "stamp": "2026-12-24T23:04:35Z",
+      "type": "noise_dba",
+      "position": "41.995828195848325,21.484215259552002",
+      "value": "49"
+    },
+    {
+      "sensorId": "8a855889-8853-4777-a0e4-107cf78ab550",
+      "stamp": "2026-12-24T23:06:18Z",
+      "type": "noise_dba",
+      "position": "41.98313146067192,21.43476663670465",
+      "value": "55"
+    },
+    {
+      "sensorId": "200cdb67-8dc5-4dcf-ac62-748db636e04e",
+      "stamp": "2026-12-24T23:03:44Z",
+      "type": "noise_dba",
+      "position": "41.97515527046036,21.456478536128998",
+      "value": "67"
+    },
+    {
+      "sensorId": "f9a91b1f-a6cf-4484-90e4-e5df7a128625",
+      "stamp": "2026-12-24T23:14:49Z",
+      "type": "noise_dba",
+      "position": "41.98284258321098,21.472823450282345",
+      "value": "68"
+    },
+    {
+      "sensorId": "a35c8770-ae2e-4639-b692-b7077e1b4e91",
+      "stamp": "2026-12-24T23:11:40Z",
+      "type": "noise_dba",
+      "position": "41.991122268024824,21.410497633676524",
+      "value": "40"
+    },
+    {
+      "sensorId": "2e8bf19a-5955-429a-840e-88ef5fe22fdb",
+      "stamp": "2026-12-24T23:13:48Z",
+      "type": "noise_dba",
+      "position": "41.988856892800186,21.445739440513908",
+      "value": "43"
+    },
+    {
+      "sensorId": "875d6f21-02d0-48aa-9e11-01d5725f96d8",
+      "stamp": "2026-12-24T23:05:11Z",
+      "type": "noise_dba",
+      "position": "42.03883771211458,21.40783744425714",
+      "value": "48"
+    },
+    {
+      "sensorId": "68538f26-664b-430b-a30e-162ad38c32b7",
+      "stamp": "2026-12-24T23:09:02Z",
+      "type": "noise_dba",
+      "position": "41.98874591491684,21.451932847350726",
+      "value": "44"
+    },
+    {
+      "sensorId": "3e2465de-c2c2-4473-9c62-7113265debd9",
+      "stamp": "2026-12-24T23:10:02Z",
+      "type": "noise_dba",
+      "position": "42.06232365614429,21.448080907397287",
+      "value": "66"
+    },
+    {
+      "sensorId": "0a058579-12c9-47be-971b-607198002d3b",
+      "stamp": "2026-12-24T23:10:17Z",
+      "type": "noise_dba",
+      "position": "41.993971648184434,21.426850013684437",
+      "value": "41"
+    },
+    {
+      "sensorId": "fef6bc74-bf86-4874-9531-51b033580379",
+      "stamp": "2026-12-24T23:01:01Z",
+      "type": "noise_dba",
+      "position": "42.001981658304395,21.388757372706504",
+      "value": "68"
+    },
+    {
+      "sensorId": "1286fb13-a4de-44cd-a390-4117fcddf1a9",
+      "stamp": "2026-12-24T23:06:04Z",
+      "type": "noise_dba",
+      "position": "42.00456526869432,21.370220684203826",
+      "value": "27"
+    },
+    {
+      "sensorId": "fae7b464-9e42-4e2f-8201-9b2868c544af",
+      "stamp": "2026-12-24T23:14:12Z",
+      "type": "noise_dba",
+      "position": "41.987585130440756,21.468077392527427",
+      "value": "68"
+    },
+    {
+      "sensorId": "007f2b03-94e6-47b3-9e3e-44273354acd5",
+      "stamp": "2026-12-24T23:02:07Z",
+      "type": "noise_dba",
+      "position": "42.055622821657266,21.305010875644516",
+      "value": "45"
+    },
+    {
+      "sensorId": "5de2a490-05f1-4f33-927e-a7e6f5664b72",
+      "stamp": "2026-12-24T23:07:52Z",
+      "type": "noise_dba",
+      "position": "41.999524662697816,21.496051878253393",
+      "value": "68"
+    },
+    {
+      "sensorId": "8defa36a-62ca-448a-9ffb-5a2848c2dfa0",
+      "stamp": "2026-12-24T23:02:57Z",
+      "type": "noise_dba",
+      "position": "42.004552505090906,21.416377346204218",
+      "value": "45"
+    }
+  ]
+}

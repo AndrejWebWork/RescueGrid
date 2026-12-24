@@ -1,0 +1,11 @@
+{
+  "count": 21929,
+  "geometry": "count only; footprints were not imported",
+  "bbox": [
+    21.296,
+    41.948,
+    21.562,
+    42.048
+  ],
+  "label": "OpenStreetMap building=* ways. Not a cadastre."
+}

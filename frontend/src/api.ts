@@ -35,6 +35,20 @@ export type Frame = {
   shelter_accessible_occupancy: Record<string, number>;
   plan_status: string;
   notes: string[];
+  rescue_units?: Array<{
+    id: string;
+    kind: string;
+    label_en: string;
+    label_mk: string;
+    node: string;
+    lon: number;
+    lat: number;
+    phase: string;
+    held_by_instructor: boolean;
+    edge_id?: string | null;
+    cordon_edge_ids?: string[];
+  }>;
+  traffic_signals?: Array<{ id: string; osm_id: string; node: string; lon: number; lat: number; mode: string }>;
 };
 
 export type Plan = {
@@ -55,7 +69,7 @@ export type Plan = {
     mode?: string;
   }>;
   unserved: Record<string, number>;
-  explanations: Array<{ code: string; en: string }>;
+  explanations: Array<{ code: string; en: string; params?: Record<string, string | number> }>;
   assumptions: string[];
   validation: { valid: boolean; issues: Array<{ code: string; message: string }> } | null;
   objectives: {
@@ -75,12 +89,14 @@ export type RunPayload = {
   frames?: Frame[];
   plans?: Plan[];
   metrics?: Array<{ name: string; value: number; units: string }>;
-  final?: { by_group: Record<string, { arrived: number; stranded: number; waiting: number; enroute: number }>; disclaimer: string };
+  final?: { by_group: Record<string, { arrived: number; stranded: number; waiting: number; enroute: number }>; disclaimer: string; action_log?: Array<{ time_s: number; actor: string; action: string }> };
   scenario_hash?: string;
   seed?: number;
   conservation_ok?: boolean;
   error?: string | null;
   medical?: MedicalView | null;
+  action_log?: Array<{ time_s: number; actor: string; action: string }>;
+  partial?: boolean;
 };
 
 export type MedicalView = {
@@ -120,20 +136,34 @@ export type MedicalView = {
   validation: { valid: boolean } | null;
 };
 
+export class ApiError extends Error {
+  code: string;
+  params: Record<string, string>;
+  constructor(code: string, params: Record<string, string> = {}) {
+    super(code);
+    this.code = code;
+    this.params = params;
+  }
+}
+
 async function read<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(path, {
     ...init,
     headers: { "Content-Type": "application/json", ...(init?.headers ?? {}) },
   });
   if (!response.ok) {
-    let detail = response.statusText;
+    let detail: unknown = response.statusText;
     try {
       const body = await response.json();
-      detail = body.detail ?? JSON.stringify(body);
+      detail = body.detail ?? body;
     } catch {
       /* keep status text */
     }
-    throw new Error(detail);
+    if (detail && typeof detail === "object" && "code" in detail) {
+      const packed = detail as { code: string; params?: Record<string, string> };
+      throw new ApiError(packed.code, packed.params ?? {});
+    }
+    throw new Error(typeof detail === "string" ? detail : JSON.stringify(detail));
   }
   return response.json() as Promise<T>;
 }
@@ -159,6 +189,41 @@ export const api = {
     read<{ status: string; database?: { connected: boolean; backend: string; postgis: string | null; detail: string } }>(
       "/api/v1/health",
     ),
+  sources: () =>
+    read<{
+      sources: Array<{
+        id: string;
+        title_en: string;
+        title_mk: string;
+        source: string;
+        url: string;
+        license: string;
+        retrieved_at: string;
+        sha256: string;
+        kind: string;
+        note_en: string;
+        note_mk: string;
+        feature_count: number;
+        status: string;
+      }>;
+    }>("/api/v1/sources"),
+  context: () =>
+    read<{
+      census_total: number;
+      age_bands: {
+        city_total?: number;
+        municipalities?: Record<string, { name_en: string; name_mk: string; total: number; bands: Record<string, number> }>;
+      };
+      osm_buildings: { count?: number; label?: string };
+      osm_pois: FeatureCollection;
+      landslides: FeatureCollection;
+      torrents: FeatureCollection;
+      wells: FeatureCollection;
+      earthquakes: FeatureCollection;
+      weather: { current?: Record<string, unknown>; attribution?: string; live?: boolean };
+      pulse_eco: { sites?: FeatureCollection; live?: boolean; sensor_count?: number };
+      disclaimer: string;
+    }>("/api/v1/context"),
   scenarios: () => read<{ scenarios: ScenarioSummary[] }>("/api/v1/scenarios"),
   scenario: (id: string) => read<{ scenario: Record<string, unknown> }>(`/api/v1/scenarios/${id}`),
   medical: (id: string) =>
@@ -179,4 +244,10 @@ export const api = {
   runDetail: (id: string) => read<RunPayload>(`/api/v1/runs/${id}`),
   control: (id: string, body: { action: string; speed_ms?: number }) =>
     read<{ status: string }>(`/api/v1/runs/${id}/controls`, { method: "POST", body: JSON.stringify(body) }),
+  injectIncident: (id: string, incident: unknown) =>
+    read<{ incident: unknown }>(`/api/v1/runs/${id}/incidents`, { method: "POST", body: JSON.stringify(incident) }),
+  unitOrder: (runId: string, unitId: string, body: unknown) =>
+    read(`/api/v1/runs/${runId}/units/${unitId}/orders`, { method: "POST", body: JSON.stringify(body) }),
+  setSignal: (runId: string, signalId: string, mode: string) =>
+    read(`/api/v1/runs/${runId}/signals/${signalId}`, { method: "POST", body: JSON.stringify({ mode }) }),
 };

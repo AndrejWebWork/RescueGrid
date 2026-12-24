@@ -1,0 +1,2225 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.445394,
+          42.0401876
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ „Свети Климент Охридски“ - Бутел",
+        "name_mk": "",
+        "osm_id": "node/552781811",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4355617,
+          41.9983639
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Музичко-балетско училиште „Илија Николовски - Луј“",
+        "name_mk": "",
+        "osm_id": "node/553868046",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.336869,
+          42.0079392
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Ѓорче Петров",
+        "name_mk": "",
+        "osm_id": "node/1092272161",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4411963,
+          41.9757689
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Дом за слепи",
+        "name_mk": "",
+        "osm_id": "node/1381590834",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4073092,
+          41.9967522
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ИТ Академија Александрија",
+        "name_mk": "",
+        "osm_id": "node/1752188289",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3831825,
+          42.0069157
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ASM",
+        "name_mk": "ASM",
+        "osm_id": "node/4410665289",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5133898,
+          42.0279527
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Кирил и Медодиј",
+        "name_mk": "ОУ Кирил и Медодиј",
+        "osm_id": "node/4658223490",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4174048,
+          41.9914476
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Helen Doron Kapistec",
+        "name_mk": "",
+        "osm_id": "node/4708705494",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.398993,
+          42.0022668
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Универзитет за туризам и менаџмент",
+        "name_mk": "",
+        "osm_id": "node/6054048713",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4276512,
+          41.9933635
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица Центар - Беко",
+        "name_mk": "",
+        "osm_id": "node/12291659400",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4323154,
+          41.9899689
+        ]
+      },
+      "properties": {
+        "kind": "hydrant",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "node/13512373491",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4207768,
+          41.9974614
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Jохан Хајнрих Песталоци",
+        "name_mk": "",
+        "osm_id": "way/16663880",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3887246,
+          42.0014174
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Братство",
+        "name_mk": "",
+        "osm_id": "way/28210582",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3940669,
+          42.0007835
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ „Јан Амос Коменски“",
+        "name_mk": "",
+        "osm_id": "way/28210848",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4201491,
+          42.0004101
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Коле Неделковски",
+        "name_mk": "",
+        "osm_id": "way/28214819",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5081391,
+          41.9951748
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Вера Јоциќ",
+        "name_mk": "",
+        "osm_id": "way/28220815",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3737041,
+          42.0052378
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Димо Хаџи Димов",
+        "name_mk": "",
+        "osm_id": "way/32299021",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.41312,
+          42.0074543
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "QSI International School of Skopje",
+        "name_mk": "",
+        "osm_id": "way/32340717",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5029475,
+          42.0036889
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Дане Крапчев",
+        "name_mk": "",
+        "osm_id": "way/32669909",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4230961,
+          41.9905667
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СМУГС Д-р Панче Караѓозов",
+        "name_mk": "",
+        "osm_id": "way/32687581",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3983251,
+          42.006214
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Лазар Трповски",
+        "name_mk": "",
+        "osm_id": "way/32784330",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3934828,
+          41.9986799
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Меѓународни Училишта НОВА (гимназија)",
+        "name_mk": "",
+        "osm_id": "way/33114282",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4253709,
+          42.0350555
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ \"26 Јули\"",
+        "name_mk": "",
+        "osm_id": "way/35540932",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4994286,
+          41.9987605
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Наум Наумовски Борче",
+        "name_mk": "",
+        "osm_id": "way/38071329",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.460302,
+          41.9845804
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУГС Љубен Лапе",
+        "name_mk": "",
+        "osm_id": "way/39303517",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4432414,
+          42.0227827
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СЕПУГС Арсени Јовков",
+        "name_mk": "",
+        "osm_id": "way/43362987",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4380288,
+          42.0110811
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Адем Јашари",
+        "name_mk": "",
+        "osm_id": "way/43676177",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4411245,
+          42.0300433
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Ќемал Јахија",
+        "name_mk": "",
+        "osm_id": "way/43682131",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3926855,
+          42.0009715
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ПСУ „Јахја Кемал“",
+        "name_mk": "",
+        "osm_id": "way/54037881",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3546105,
+          42.0178575
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Страшо Пинџур",
+        "name_mk": "",
+        "osm_id": "way/121167696",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4129186,
+          42.0002296
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Медиа Арт Студио",
+        "name_mk": "",
+        "osm_id": "way/122868894",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4207442,
+          41.995548
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Средно уметничко училиште „Лазар Личеновски“",
+        "name_mk": "",
+        "osm_id": "way/122885860",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4316584,
+          41.9828559
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ „Кузман Јосифовски - Питу “",
+        "name_mk": "",
+        "osm_id": "way/163003853",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4323628,
+          41.9869025
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУГС Народен херој Кузман Јосифоски-Питу",
+        "name_mk": "",
+        "osm_id": "way/163004660",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4087699,
+          42.0036331
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ „Вера Циривири - Трена“",
+        "name_mk": "OOU \"Vera Ciriviri - Trena\"",
+        "osm_id": "way/174273487",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4512855,
+          41.9913277
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ „Браќа Миладиновци“",
+        "name_mk": "",
+        "osm_id": "way/174464034",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4499989,
+          41.9867408
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ „Блаже Конески“",
+        "name_mk": "",
+        "osm_id": "way/174471972",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4347755,
+          41.989222
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ „Димитар Миладинов“",
+        "name_mk": "",
+        "osm_id": "way/174481179",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4589973,
+          42.0146522
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Глигор Прличев",
+        "name_mk": "",
+        "osm_id": "way/175097886",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4645979,
+          42.006155
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Панче Арсовски",
+        "name_mk": "",
+        "osm_id": "way/175109039",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3959781,
+          41.9961948
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Владо Тасевски",
+        "name_mk": "",
+        "osm_id": "way/175199070",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3994562,
+          41.993194
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Средно угостителско училиште \"Лазар Танев\"",
+        "name_mk": "",
+        "osm_id": "way/175202015",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4389268,
+          41.9973786
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Кирил и Методиј",
+        "name_mk": "",
+        "osm_id": "way/175398193",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4661397,
+          42.0034817
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Стив Наумов",
+        "name_mk": "ООУ Стив Наумов",
+        "osm_id": "way/175428047",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.463513,
+          42.0031468
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Гази Баба",
+        "name_mk": "",
+        "osm_id": "way/175441982",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4406176,
+          41.9891952
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ 11 Октомври",
+        "name_mk": "",
+        "osm_id": "way/175451781",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.439065,
+          41.9899896
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска Станица Кисела Вода",
+        "name_mk": "",
+        "osm_id": "way/175451783",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4380952,
+          41.9905758
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Раде Јовчевски - Корчагин",
+        "name_mk": "",
+        "osm_id": "way/175451790",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4590126,
+          41.9982129
+        ]
+      },
+      "properties": {
+        "kind": "fire_station",
+        "name": "Противпожарна станица - Автокоманда",
+        "name_mk": "",
+        "osm_id": "way/175463405",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4124797,
+          42.0061474
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Гимназија \"Орце Николов\"",
+        "name_mk": "",
+        "osm_id": "way/175519127",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.441656,
+          42.0104452
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Хасан Приштина",
+        "name_mk": "ООУ Хасан Приштина",
+        "osm_id": "way/175884915",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4332456,
+          42.0134211
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Васил Главинов",
+        "name_mk": "",
+        "osm_id": "way/175888054",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4335628,
+          42.0196768
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Рајко Жинзифов",
+        "name_mk": "",
+        "osm_id": "way/175890712",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4428917,
+          42.0219894
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Петар Здравковски Пенко",
+        "name_mk": "",
+        "osm_id": "way/175892208",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4350613,
+          42.0244071
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Зеф Љуш Марку",
+        "name_mk": "",
+        "osm_id": "way/175896365",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4517927,
+          42.0208223
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Панајот Гиновски",
+        "name_mk": "",
+        "osm_id": "way/175897525",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4444741,
+          42.0085568
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Лирија",
+        "name_mk": "",
+        "osm_id": "way/175898988",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4432038,
+          42.0048656
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Тефјуз",
+        "name_mk": "",
+        "osm_id": "way/175903378",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4462822,
+          42.0208384
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУРЦ Иднина",
+        "name_mk": "",
+        "osm_id": "way/175912096",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4410866,
+          42.0160487
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Имри Елези",
+        "name_mk": "ООУ Имри Елези",
+        "osm_id": "way/175912102",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4362645,
+          42.0052312
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Јашар Беј Шкупи",
+        "name_mk": "",
+        "osm_id": "way/175915277",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4172142,
+          41.9872301
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "way/176171869",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4469021,
+          42.0309216
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Живко Брајковски",
+        "name_mk": "",
+        "osm_id": "way/176295164",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4101523,
+          41.9987542
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Војдан Чернодрински",
+        "name_mk": "",
+        "osm_id": "way/176504900",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4019205,
+          41.9997037
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Георги Димитров",
+        "name_mk": "",
+        "osm_id": "way/176513052",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4131569,
+          42.0042786
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Христијан Тодоровски Карпош",
+        "name_mk": "",
+        "osm_id": "way/176720023",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4137622,
+          42.0045613
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Центар за странски јазици",
+        "name_mk": "Центар за странски јазици",
+        "osm_id": "way/176720024",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3942521,
+          41.9986019
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Меѓународни Училишта НОВА (основно училиште)",
+        "name_mk": "",
+        "osm_id": "way/177029322",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3574943,
+          42.0030971
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Димитар Беровски",
+        "name_mk": "",
+        "osm_id": "way/177120437",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3638121,
+          42.0043695
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Кочо Рацин",
+        "name_mk": "",
+        "osm_id": "way/177122241",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4817811,
+          42.0029159
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ДУЦОР Партенија Зографски",
+        "name_mk": "ДУЦОР Партенија Зографски",
+        "osm_id": "way/177405949",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4801674,
+          41.983114
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Лазо Ангеловски",
+        "name_mk": "",
+        "osm_id": "way/179481461",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4613502,
+          41.9779285
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "С.У.Г.С. Владо Тасевски",
+        "name_mk": "",
+        "osm_id": "way/179747905",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4449929,
+          41.9805271
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Невена Георгиева Дуња",
+        "name_mk": "",
+        "osm_id": "way/179790349",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4111816,
+          42.0022791
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска Станица Карпош 1",
+        "name_mk": "",
+        "osm_id": "way/182277628",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3368528,
+          42.0077915
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Ѓорче Петров",
+        "name_mk": "",
+        "osm_id": "way/182458592",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4754764,
+          42.0016134
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "АСУЦ Боро Петрушевски",
+        "name_mk": "",
+        "osm_id": "way/190034508",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4389091,
+          41.9798991
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СЕПУГС Васил Антевски - Дрен",
+        "name_mk": "",
+        "osm_id": "way/224469841",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4060512,
+          41.9967465
+        ]
+      },
+      "properties": {
+        "kind": "fire_station",
+        "name": "Противпожарна станица - Тафталиџе",
+        "name_mk": "",
+        "osm_id": "way/227639685",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3494164,
+          42.0311314
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Тихомир Милошевски",
+        "name_mk": "",
+        "osm_id": "way/229233371",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4868579,
+          41.983424
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "way/229832923",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.479366,
+          42.00229
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СЕТУ Михајло Пупин",
+        "name_mk": "",
+        "osm_id": "way/231156207",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4642714,
+          41.9788554
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС \"Марија Кири Склодовска\"",
+        "name_mk": "",
+        "osm_id": "way/231952324",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.417858,
+          41.9829407
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска Станица Водно",
+        "name_mk": "",
+        "osm_id": "way/248643496",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.483652,
+          41.9558301
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Рајко Жинзифов",
+        "name_mk": "",
+        "osm_id": "way/254488376",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4734539,
+          41.985689
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска Станица - Аеродром",
+        "name_mk": "",
+        "osm_id": "way/284468247",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4590252,
+          41.9836427
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "СВР Скопје - ЕИК",
+        "name_mk": "",
+        "osm_id": "way/284468249",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4869272,
+          41.9698352
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "О.У. Гоце Делчев",
+        "name_mk": "",
+        "osm_id": "way/284497895",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4714279,
+          41.974652
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Лисиче",
+        "name_mk": "",
+        "osm_id": "way/284497912",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.471096,
+          41.9793878
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "О.У. Александар Македонски",
+        "name_mk": "",
+        "osm_id": "way/284497939",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4665127,
+          41.976845
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Градинка Весели Цветови",
+        "name_mk": "",
+        "osm_id": "way/284540688",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.476256,
+          41.9735867
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ „Димитар Македонски“",
+        "name_mk": "",
+        "osm_id": "way/284540689",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4458969,
+          41.9853253
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ДСУ Димитар Влахов",
+        "name_mk": "",
+        "osm_id": "way/284743279",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4366392,
+          41.9848465
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУРЦ Др. Златан Сремец",
+        "name_mk": "",
+        "osm_id": "way/375374252",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4439354,
+          42.0018429
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУГС Битолски Конгрес",
+        "name_mk": "",
+        "osm_id": "way/378122457",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3832836,
+          42.0261333
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ „Аврам Писевски“",
+        "name_mk": "",
+        "osm_id": "way/378291427",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3705171,
+          42.0039542
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Димитар Поп Георгиев - Беровски",
+        "name_mk": "",
+        "osm_id": "way/379561907",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5547672,
+          42.0258142
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "way/404384222",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.551251,
+          42.0231378
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "way/407533366",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5602466,
+          42.023868
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Ѓорѓија Кастриот",
+        "name_mk": "",
+        "osm_id": "way/407544555",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4387003,
+          42.0056577
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Бит Пазар",
+        "name_mk": "",
+        "osm_id": "way/474879955",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4221375,
+          42.0006861
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Интернационално Школо",
+        "name_mk": "",
+        "osm_id": "way/477325820",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3819862,
+          42.0019155
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "QSI International School of Skopje",
+        "name_mk": "",
+        "osm_id": "way/533806913",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4002562,
+          42.0044076
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Никола Карев",
+        "name_mk": "",
+        "osm_id": "way/548212321",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3878614,
+          42.0063887
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Петар Поп Арсов",
+        "name_mk": "",
+        "osm_id": "way/577146046",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3508135,
+          42.0081353
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Мирче Ацев",
+        "name_mk": "",
+        "osm_id": "way/612628053",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4443324,
+          41.9781468
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Kiril Pejchinovik",
+        "name_mk": "",
+        "osm_id": "way/844322211",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4261486,
+          41.9943192
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Гимназија „Јосип Броз-Тито”",
+        "name_mk": "",
+        "osm_id": "way/899134885",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4142703,
+          41.9925246
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ,,Киро Глигоров''",
+        "name_mk": "",
+        "osm_id": "way/922175325",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4464771,
+          42.0376462
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Бутел",
+        "name_mk": "",
+        "osm_id": "way/1001092512",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3621944,
+          42.008782
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Ѓорче Петров",
+        "name_mk": "",
+        "osm_id": "way/1001116861",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3623942,
+          42.0087858
+        ]
+      },
+      "properties": {
+        "kind": "fire_station",
+        "name": "Противпожарна станица Ѓорче Петров",
+        "name_mk": "",
+        "osm_id": "way/1185921061",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5355248,
+          41.959206
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "",
+        "name_mk": "",
+        "osm_id": "way/1312092873",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3278174,
+          42.0037009
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СУГС Сарај",
+        "name_mk": "",
+        "osm_id": "way/1316188042",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4383723,
+          42.0057672
+        ]
+      },
+      "properties": {
+        "kind": "fire_station",
+        "name": "Противпожарна станица - Бит Пазар",
+        "name_mk": "",
+        "osm_id": "way/1328466945",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4266481,
+          42.0432075
+        ]
+      },
+      "properties": {
+        "kind": "police",
+        "name": "Полициска станица - Шуто Оризари",
+        "name_mk": "",
+        "osm_id": "way/1328467683",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4024466,
+          42.0012833
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "СГГУГС „Здравко Цветковски“ - Скопје",
+        "name_mk": "",
+        "osm_id": "way/1362818963",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4076307,
+          42.0090193
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "International School Maximilian",
+        "name_mk": "",
+        "osm_id": "way/1491839042",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.436425,
+          41.9826456
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "Партенија Зографски",
+        "name_mk": "",
+        "osm_id": "way/1517855530",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4437789,
+          41.9721385
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Круме Кепески",
+        "name_mk": "",
+        "osm_id": "way/1517855534",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4647615,
+          41.9895085
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ОУ Ѓорѓија Пулевски",
+        "name_mk": "",
+        "osm_id": "way/1529753734",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4031765,
+          42.0141938
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "IPS - International Primary School",
+        "name_mk": "Меѓународно основно училиште",
+        "osm_id": "way/1572222948",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4589973,
+          42.0146522
+        ]
+      },
+      "properties": {
+        "kind": "school",
+        "name": "ООУ Григор Прличев",
+        "name_mk": "",
+        "osm_id": "relation/2434814",
+        "label": "OpenStreetMap tagged object. Not a city inventory.",
+        "source": "OpenStreetMap"
+      }
+    }
+  ],
+  "counts": {
+    "school": 105,
+    "police": 13,
+    "hydrant": 1,
+    "fire_station": 4
+  }
+}

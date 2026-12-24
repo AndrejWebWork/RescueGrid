@@ -53,9 +53,9 @@ def travel_seconds(edge: RoadEdge, mode: TransportMode | str) -> float:
     return edge.length_m / speed_mps(mode)
 
 
-def travel_ticks(edge: RoadEdge, mode: TransportMode | str, tick_s: int) -> int:
+def travel_ticks(edge: RoadEdge, mode: TransportMode | str, tick_s: int, extra_s: float = 0.0) -> int:
     """Discrete link time. A link always takes at least one tick."""
-    return max(1, int(round(travel_seconds(edge, mode) / tick_s)))
+    return max(1, int(round((travel_seconds(edge, mode) + extra_s) / tick_s)))
 
 
 def entry_capacity(edge: RoadEdge, tick_s: int, factor: float = 1.0) -> int:

@@ -22,6 +22,7 @@ from app.domain.medical import (
     Severity,
 )
 from app.domain.models import DemandGroup, Incident, IncidentType, Network, Node, Resources, Scenario, Shelter, TransportMode, seal_scenario
+from app.simulation.fleet import seed_city_units
 from app.ingestion.osm import REQUIRED_BRIDGE_TOKENS, SKOPJE_CITY_BBOX, load_osm_file
 from app.ingestion.population import CENSUS_SOURCE, CITY_POPULATION, EXERCISE_PEOPLE, MUNICIPALITIES, exercise_sample
 from app.ingestion.validate import validate_network, validate_scenario
@@ -186,6 +187,7 @@ def _seal(network: Network, ident: str, name: str, seed: int, incidents: list[In
         groups=_groups(network),
         shelters=_shelters(network),
         incidents=[item for item in incidents if item is not None],
+        rescue_units=seed_city_units(network),
         resources=Resources(
             accessible_seats=_scaled(800),
             notes="Synthetic accessible seats scaled with the census total. Not a vehicle inventory.",
@@ -201,6 +203,7 @@ def _seal(network: Network, ident: str, name: str, seed: int, incidents: list[In
             "A modeled bridge is not a statement that it is open, closed, or safe.",
             "Hospital bed figures, where shown, are published approximations. See each facility note.",
             "The helicopter is a map animation. It is not an air asset and not a dispatch.",
+            "Police, fire and ambulance icons are a small labelled synthetic fleet. They are not a city inventory.",
         ]
         + ([f"Required bridge names not found in this extract: {', '.join(absent)}."] if absent else ["Stone Bridge, Goce Delchev Bridge, Bridge of Arts and Bridge of Civilizations are present as named OSM bridge ways."]),
     )

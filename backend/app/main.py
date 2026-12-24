@@ -36,7 +36,7 @@ def create_app() -> FastAPI:
             return JSONResponse(
                 status_code=403,
                 content={
-                    "detail": "This prototype cannot send alerts, control signals, or dispatch resources.",
+                    "detail": {"code": "dispatch_blocked", "params": {}},
                     "simulation_only": True,
                 },
             )

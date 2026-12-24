@@ -90,6 +90,13 @@ class IncidentType(str, Enum):
     shelter_capacity_loss = "shelter_capacity_loss"
     exposure = "exposure"
     contradictory_open = "contradictory_open"
+    blocked_road = "blocked_road"
+    damaged_bridge = "damaged_bridge"
+    collapsed_building = "collapsed_building"
+    fire_area = "fire_area"
+    flood_area = "flood_area"
+    hospital_capacity_loss = "hospital_capacity_loss"
+    road_reopen = "road_reopen"
 
 
 class Incident(BaseModel):
@@ -109,6 +116,61 @@ class Incident(BaseModel):
     exposure: float | None = Field(default=None, ge=0, le=1)
     expires_at_s: int | None = Field(default=None, ge=0)
     note: str = ""
+    hospital_id: str | None = None
+    lon: float | None = None
+    lat: float | None = None
+    polygon: list[tuple[float, float]] = Field(default_factory=list)
+    actor: str = ""
+    instructor: bool = False
+    radius_m: float | None = None
+
+
+class RescueUnitSpec(BaseModel):
+    """Synthetic labelled emergency vehicle. Not a real inventory."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    id: str
+    kind: Literal["police", "fire", "ambulance"]
+    label_en: str
+    label_mk: str
+    base_node: str
+    note: str = "Synthetic exercise unit. Not a real crew and not a dispatch."
+
+
+class TrafficSignal(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str
+    osm_id: str
+    node: str
+    lon: float
+    lat: float
+    mode: Literal["cycle", "priority", "failed"] = "cycle"
+
+
+class RescueUnitState(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str
+    kind: str
+    label_en: str
+    label_mk: str
+    node: str
+    lon: float
+    lat: float
+    phase: str
+    held_by_instructor: bool
+    edge_id: str | None = None
+    cordon_edge_ids: list[str] = Field(default_factory=list)
+
+
+class ActionLogEntry(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    time_s: int
+    actor: str
+    action: str
 
 
 class Weights(BaseModel):
@@ -145,6 +207,7 @@ class Network(BaseModel):
     nodes: list[Node]
     edges: list[RoadEdge]
     limitations: list[str]
+    traffic_signals: list[TrafficSignal] = Field(default_factory=list)
 
 
 class Scenario(BaseModel):
@@ -161,6 +224,7 @@ class Scenario(BaseModel):
     groups: list[DemandGroup]
     shelters: list[Shelter]
     incidents: list[Incident]
+    rescue_units: list[RescueUnitSpec] = Field(default_factory=list)
     weights: Weights = Field(default_factory=Weights)
     resources: Resources = Field(default_factory=Resources)
     edge_capacity_per_min: dict[str, int] = Field(default_factory=dict)
@@ -320,6 +384,8 @@ class Frame(BaseModel):
     plan_id: str | None
     plan_status: str
     notes: list[str]
+    rescue_units: list[RescueUnitState] = Field(default_factory=list)
+    traffic_signals: list[TrafficSignal] = Field(default_factory=list)
 
 
 class MetricPoint(BaseModel):
@@ -337,10 +403,17 @@ def canonical_hash(payload: dict) -> str:
     return hashlib.sha256(raw.encode()).hexdigest()
 
 
+_HASH_SKIP_SCENARIO = ("content_hash", "version", "rescue_units")
+_HASH_SKIP_INCIDENT = ("hospital_id", "lon", "lat", "polygon", "actor", "instructor", "radius_m")
+
+
 def hash_scenario(scenario: Scenario) -> str:
     data = scenario.model_dump(mode="json")
-    data.pop("content_hash", None)
-    data.pop("version", None)
+    for key in _HASH_SKIP_SCENARIO:
+        data.pop(key, None)
+    for incident in data.get("incidents", []):
+        for key in _HASH_SKIP_INCIDENT:
+            incident.pop(key, None)
     return canonical_hash(data)
 
 

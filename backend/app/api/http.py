@@ -14,6 +14,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from app import __version__
 from app.domain.models import Incident, IncidentType
+from app.domain.traversal import haversine_m
 from app.domain.water import WaterSource
 from app.fire.catalog import apply_drought
 from app.fire.pickups import geojson, recommend
@@ -24,12 +25,17 @@ from app.medical.service import medical_for_run
 from app.metrics.benchmark import run_benchmark
 from app.planners.interface import PLANNER_NAMES
 from app.simulation.engine import FlowSimulation
+from app.ingestion.context import load_context, load_index
 from app.store import RunRecord, get_store
 
 router = APIRouter(prefix="/api/v1")
 _LIVE: dict[str, "LiveRun"] = {}
 _LIVE_LOCK = threading.Lock()
 _HITS: dict[str, list[float]] = defaultdict(list)
+
+
+def fail(status: int, code: str, **params: object) -> None:
+    raise HTTPException(status, {"code": code, "params": {key: str(value) for key, value in params.items()}})
 
 
 class PlanBody(BaseModel):
@@ -48,6 +54,16 @@ class RunBody(BaseModel):
 class ControlBody(BaseModel):
     action: str
     speed_ms: int | None = Field(default=None, ge=0, le=5000)
+
+
+class UnitOrderBody(BaseModel):
+    action: Literal["send", "hold", "release", "return", "cordon-on", "cordon-off"]
+    target_node: str | None = None
+    edge_ids: list[str] = Field(default_factory=list)
+
+
+class SignalBody(BaseModel):
+    mode: Literal["cycle", "priority", "failed"]
 
 
 class AckBody(BaseModel):
@@ -100,14 +116,14 @@ def _limit(request: Request) -> None:
     key = request.client.host if request.client else "local"
     hits = [stamp for stamp in _HITS[key] if now - stamp < 60]
     if len(hits) >= 60:
-        raise HTTPException(429, "Too many requests for this local prototype.")
+        fail(429, "rate_limited")
     hits.append(now)
     _HITS[key] = hits
 
 
 def _planner(name: str) -> str:
     if name not in PLANNER_NAMES:
-        raise HTTPException(400, f"Unknown planner. Choose one of: {', '.join(PLANNER_NAMES)}")
+        fail(400, "unknown_planner", names=", ".join(PLANNER_NAMES))
     return name
 
 
@@ -115,7 +131,7 @@ def _scenario_or_404(scenario_id: str):
     store = get_store()
     scenario = store.scenarios.get(scenario_id)
     if scenario is None:
-        raise HTTPException(404, "Scenario not found")
+        fail(404, "scenario_not_found")
     return scenario
 
 
@@ -196,6 +212,7 @@ def _result_payload(result) -> dict:
         "metrics": [point.model_dump(mode="json") for point in result.metrics],
         "final": result.final,
         "conservation_ok": result.conservation_ok,
+        "action_log": result.final.get("action_log", []),
     }
 
 
@@ -215,6 +232,22 @@ def health():
             "detail": store.database_detail,
         },
     }
+
+
+@router.get("/sources")
+def list_sources():
+    return {
+        "simulation_only": True,
+        "disclaimer": "Source register for cached research layers. Not a live feed.",
+        "sources": load_index(),
+    }
+
+
+@router.get("/context")
+def city_context():
+    body = load_context()
+    body["simulation_only"] = True
+    return body
 
 
 class WaterDraft(BaseModel):
@@ -273,7 +306,7 @@ def add_water_source(body: WaterDraft):
 def wildfire_pickups(fire_id: str, drought: bool = False):
     fire = get_store().wildfires.get(fire_id)
     if fire is None:
-        raise HTTPException(404, "Simulated wildfire not found")
+        fail(404, "wildfire_not_found")
     sources = _water_list(drought)
     rows, metrics = recommend(fire, sources)
     return {
@@ -310,11 +343,13 @@ def list_networks():
 def get_network(network_id: str):
     network = get_store().networks.get(network_id)
     if network is None:
-        raise HTTPException(404, "Network not found")
+        fail(404, "network_not_found")
     if len(network.edges) > 1500:
         from app.twin.model import DigitalTwin
 
         twin = DigitalTwin(network)
+        payload = twin.display_geojson()
+        payload["features"].extend(_signal_features(network))
         return {
             "simulation_only": True,
             "network": {
@@ -326,8 +361,9 @@ def get_network(network_id: str):
                 "nodes": len(network.nodes),
                 "edges": len(network.edges),
                 "limitations": network.limitations,
+                "traffic_signals": [item.model_dump(mode="json") for item in network.traffic_signals],
             },
-            "geojson": twin.display_geojson(),
+            "geojson": payload,
         }
     features = []
     for edge in network.edges:
@@ -359,6 +395,7 @@ def get_network(network_id: str):
                 "properties": {"id": node.id, "name": node.name, "kind": node.kind},
             }
         )
+    features.extend(_signal_features(network))
     return {
         "simulation_only": True,
         "network": network.model_dump(mode="json"),
@@ -366,11 +403,22 @@ def get_network(network_id: str):
     }
 
 
+def _signal_features(network) -> list[dict]:
+    return [
+        {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [item.lon, item.lat]},
+            "properties": {"id": item.id, "kind": "signal", "mode": item.mode, "node": item.node, "osm_id": item.osm_id},
+        }
+        for item in network.traffic_signals
+    ]
+
+
 @router.get("/networks/{network_id}/critical-edges")
 def network_critical(network_id: str, limit: int = Query(default=8, ge=1, le=30)):
     network = get_store().networks.get(network_id)
     if network is None:
-        raise HTTPException(404, "Network not found")
+        fail(404, "network_not_found")
     return {
         "simulation_only": True,
         "disclaimer": "Betweenness on the modeled graph. Not a structural safety finding.",
@@ -386,7 +434,7 @@ def import_network(body: ImportBody):
         network = Network.model_validate(body.network)
         validate_network(network)
     except (DataError, Exception) as exc:
-        raise HTTPException(422, str(exc)) from exc
+        fail(422, "validation")
     get_store().save_network(network)
     return {"id": network.id, "graph_version": network.graph_version, "simulation_only": True}
 
@@ -402,18 +450,18 @@ def import_osm(body: OsmImportBody):
     root = DATA_DIR.resolve()
     path = (root / body.file).resolve()
     if not path.is_relative_to(root) or path.suffix.lower() not in {".osm", ".xml"}:
-        raise HTTPException(422, "OSM import must name a .osm or .xml file inside the data directory")
+        fail(422, "osm_file")
     if not path.is_file():
-        raise HTTPException(404, "OSM extract is not in the data directory. Prepare it before import.")
+        fail(404, "osm_missing")
     if body.bbox is not None:
         try:
             assert_skopje_area(body.bbox)
         except ValueError as exc:
-            raise HTTPException(422, str(exc)) from exc
+            fail(422, "validation")
     try:
         network, record = load_osm_file(path, body.network_id, body.name, body.bbox)
     except (DataError, ValueError) as exc:
-        raise HTTPException(422, str(exc)) from exc
+        fail(422, "validation")
     store = get_store()
     store.save_network(network)
     store.manifests[network.id] = record
@@ -491,7 +539,7 @@ def get_scenario(scenario_id: str):
 def patch_scenario(scenario_id: str, body: ScenarioPatch):
     scenario = _scenario_or_404(scenario_id)
     if body.version != scenario.version:
-        raise HTTPException(409, "Scenario version is stale. Reload and try again.")
+        fail(409, "stale_version")
     shelters = list(scenario.shelters)
     groups = list(scenario.groups)
     if body.shelter_capacity:
@@ -542,7 +590,7 @@ def patch_scenario(scenario_id: str, body: ScenarioPatch):
     try:
         stored = get_store().save_scenario(updated)
     except (DataError, Exception) as exc:
-        raise HTTPException(422, str(exc)) from exc
+        fail(422, "validation")
     return {"simulation_only": True, "scenario": stored.model_dump(mode="json")}
 
 
@@ -566,7 +614,7 @@ def fork_scenario(scenario_id: str, body: ForkBody):
     try:
         stored = store.save_scenario(copy)
     except (DataError, Exception) as exc:
-        raise HTTPException(422, str(exc)) from exc
+        fail(422, "validation")
     return {"simulation_only": True, "scenario": stored.model_dump(mode="json")}
 
 
@@ -574,16 +622,16 @@ def fork_scenario(scenario_id: str, body: ForkBody):
 def add_incident(scenario_id: str, incident: Incident, version: int = Query(...)):
     scenario = _scenario_or_404(scenario_id)
     if version != scenario.version:
-        raise HTTPException(409, "Scenario version is stale. Reload and try again.")
+        fail(409, "stale_version")
     if any(item.id == incident.id for item in scenario.incidents):
-        raise HTTPException(409, "Incident id already exists")
+        fail(409, "incident_exists")
     updated = scenario.model_copy(
         update={"incidents": [*scenario.incidents, incident], "version": scenario.version + 1}
     )
     try:
         stored = get_store().save_scenario(updated)
     except (DataError, Exception) as exc:
-        raise HTTPException(422, str(exc)) from exc
+        fail(422, "validation")
     return {"simulation_only": True, "scenario": stored.model_dump(mode="json")}
 
 
@@ -606,7 +654,7 @@ def compute_plan(scenario_id: str, body: PlanBody, request: Request):
 def get_plan(plan_id: str):
     plan = get_store().plans.get(plan_id)
     if plan is None:
-        raise HTTPException(404, "Plan not found")
+        fail(404, "plan_not_found")
     return {"simulation_only": True, "plan": plan.model_dump(mode="json")}
 
 
@@ -626,7 +674,7 @@ def start_run(
     network = store.network_for(scenario)
     ticks = scenario.horizon_s // scenario.tick_s
     if ticks > 120:
-        raise HTTPException(422, "Horizon exceeds the bounded job limit")
+        fail(422, "horizon_limit")
     record = RunRecord(
         id=store.new_id("run"),
         scenario_id=scenario.id,
@@ -637,7 +685,7 @@ def start_run(
     )
     if body.sync:
         if ticks > 80:
-            raise HTTPException(422, "Synchronous runs are limited to 80 ticks")
+            fail(422, "sync_ticks")
         try:
             record.payload = _execute_sync(scenario, network, body.planner, body.extra_incidents)
             record.status = "completed"
@@ -664,7 +712,7 @@ def start_run(
 def get_run(run_id: str):
     record = get_store().runs.get(run_id)
     if record is None:
-        raise HTTPException(404, "Run not found")
+        fail(404, "run_not_found")
     with _LIVE_LOCK:
         live = _LIVE.get(run_id)
     pending = None
@@ -688,6 +736,7 @@ def get_run(run_id: str):
                     "plans": [plan.model_dump(mode="json") for plan in live.sim.plans],
                     "metrics": [],
                     "partial": True,
+                    "action_log": [entry.model_dump(mode="json") for entry in live.sim.action_log],
                 }
     if pending is not None:
         from app.domain.models import Plan
@@ -703,11 +752,11 @@ def get_run(run_id: str):
 def control_run(run_id: str, body: ControlBody):
     record = get_store().runs.get(run_id)
     if record is None:
-        raise HTTPException(404, "Run not found")
+        fail(404, "run_not_found")
     with _LIVE_LOCK:
         live = _LIVE.get(run_id)
     if live is None:
-        raise HTTPException(409, "This run is not controllable. Synchronous runs finish before the response.")
+        fail(409, "run_not_controllable")
     action = body.action
     with live.lock:
         if action == "pause":
@@ -727,30 +776,84 @@ def control_run(run_id: str, body: ControlBody):
             live.cancel = True
         elif action == "speed":
             if body.speed_ms is None:
-                raise HTTPException(400, "speed requires speed_ms")
+                fail(400, "speed_ms")
             live.speed_ms = body.speed_ms
         else:
-            raise HTTPException(400, "Action must be pause, resume, step, cancel, or speed")
+            fail(400, "bad_action")
         record.status = live.status
     return {"id": run_id, "status": record.status, "simulation_only": True}
 
 
-@router.post("/runs/{run_id}/incidents")
-def inject_run_incident(run_id: str, incident: Incident):
+def _live_or_409(run_id: str) -> LiveRun:
     with _LIVE_LOCK:
         live = _LIVE.get(run_id)
     if live is None:
-        raise HTTPException(409, "Incidents can be injected into a live asynchronous run.")
+        fail(409, "need_live")
+    return live
+
+
+def _nearby_edge_ids(network, lon: float, lat: float, radius_m: float = 180) -> list[str]:
+    hits: list[str] = []
+    for edge in network.edges:
+        mid = edge.geometry[len(edge.geometry) // 2]
+        if haversine_m(lon, lat, mid[0], mid[1]) <= radius_m:
+            hits.append(edge.id)
+    return hits[:24]
+
+
+@router.post("/runs/{run_id}/incidents")
+def inject_run_incident(run_id: str, incident: Incident):
+    live = _live_or_409(run_id)
     with live.lock:
-        live.sim.inject(incident)
-    return {"id": run_id, "incident": incident.id, "simulation_only": True}
+        payload = incident
+        if not payload.edge_ids and payload.lon is not None and payload.lat is not None:
+            nearby = _nearby_edge_ids(live.sim.network, payload.lon, payload.lat, payload.radius_m or 180)
+            payload = payload.model_copy(update={"edge_ids": nearby})
+        stored = live.sim.inject_next_tick(payload)
+    return {"id": run_id, "incident": stored.model_dump(mode="json"), "simulation_only": True, "note": "Takes effect on the next tick. Simulated only."}
+
+
+@router.delete("/runs/{run_id}/incidents/{incident_id}")
+def withdraw_run_incident(run_id: str, incident_id: str):
+    live = _live_or_409(run_id)
+    with live.lock:
+        found = live.sim.withdraw(incident_id)
+    if not found:
+        fail(404, "incident_not_pending")
+    return {"id": run_id, "incident": incident_id, "simulation_only": True}
+
+
+@router.post("/runs/{run_id}/units/{unit_id}/orders")
+def order_unit(run_id: str, unit_id: str, body: UnitOrderBody):
+    live = _live_or_409(run_id)
+    with live.lock:
+        try:
+            phase = live.sim.order_unit(unit_id, body.action, target_node=body.target_node, edge_ids=body.edge_ids)
+        except KeyError:
+            fail(404, "unit_not_found")
+        except ValueError as exc:
+            fail(400, "validation")
+    return {"id": run_id, "unit_id": unit_id, "phase": phase, "simulation_only": True, "note": "Exercise order. Not a dispatch."}
+
+
+@router.post("/runs/{run_id}/signals/{signal_id}")
+def set_signal(run_id: str, signal_id: str, body: SignalBody):
+    live = _live_or_409(run_id)
+    with live.lock:
+        try:
+            signal = live.sim.set_signal_mode(signal_id, body.mode)
+        except KeyError:
+            fail(404, "signal_not_found")
+        except ValueError as exc:
+            fail(400, "validation")
+    return {"id": run_id, "signal": signal.model_dump(mode="json"), "simulation_only": True}
 
 
 @router.get("/runs/{run_id}/metrics")
 def run_metrics(run_id: str):
     record = get_store().runs.get(run_id)
     if record is None or not record.payload:
-        raise HTTPException(404, "Metrics are not available yet")
+        fail(404, "metrics_missing")
     return {
         "simulation_only": True,
         "metrics": record.payload.get("metrics", []),
@@ -762,12 +865,9 @@ def run_metrics(run_id: str):
 def export_run(run_id: str, reviewer_acknowledged: bool = Query(default=False)):
     record = get_store().runs.get(run_id)
     if record is None or not record.payload:
-        raise HTTPException(404, "Nothing to export yet")
+        fail(404, "nothing_to_export")
     if not reviewer_acknowledged:
-        raise HTTPException(
-            409,
-            "A person must acknowledge that this is a reviewed simulation before export.",
-        )
+        fail(409, "export_ack")
     record.reviewer_acknowledged = True
     get_store().save_run(record)
     package = {
@@ -795,9 +895,9 @@ def benchmarks(body: BenchmarkBody, request: Request):
         _planner(name)
     jobs = len(body.families) * len(body.planners) * len(body.seeds)
     if jobs > 80 or jobs < 1:
-        raise HTTPException(422, "Benchmark jobs must be between 1 and 80")
+        fail(422, "benchmark_jobs")
     if body.city not in {"toy", "skopje"}:
-        raise HTTPException(400, "City must be toy or skopje")
+        fail(400, "city")
     rows = run_benchmark(
         families=body.families,
         planners=body.planners,

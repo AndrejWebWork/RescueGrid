@@ -1,5 +1,9 @@
 # Processed data
 
-Generated files in this directory are gitignored. They are produced locally by `scripts/prepare_skopje_osm.py` from a bounded OpenStreetMap extract.
+Slim JSON and GeoJSON written by `python scripts/fetch_skopje_context.py`.
 
-Do not commit the GeoJSON until the team has accepted the ODbL attribution and share-alike duties for that derived database. The manifest next to it records the source URL, retrieval time, SHA-256, CRS and content hash.
+- `data/raw/` stays gitignored (full downloads, Overpass JSON, CSVs, WMS PNG).
+- Manifests and slim layers in this folder record source, URL, license, retrieve time and SHA-256 in `sources.json`.
+- OpenStreetMap derived files are © OpenStreetMap contributors, ODbL. They are tagged objects, not a city inventory.
+- data.gov.mk environment tables are CC0 and were reprojected from Gauss–Krüger EPSG:6316.
+- Do not treat any of these layers as live operational data.

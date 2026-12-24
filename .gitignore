@@ -13,8 +13,10 @@ node_modules/
 dist/
 frontend/dist/
 data/raw/
-data/processed/*
-!data/processed/README.md
+data/processed/*.tif
+data/processed/*.png
+data/processed/*.osm
+data/processed/*.xml
 experiments/results/*.png
 .DS_Store
 *.log

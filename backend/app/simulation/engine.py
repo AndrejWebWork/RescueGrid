@@ -13,15 +13,18 @@ import uuid
 from dataclasses import dataclass, field
 
 from app.domain.models import (
+    ActionLogEntry,
     DemandGroup,
     Frame,
     Incident,
+    IncidentType,
     MetricPoint,
     Network,
     Plan,
     ReplannableUnit,
     Scenario,
     Shelter,
+    TrafficSignal,
     TransportMode,
 )
 from app.domain.observations import PhysicalWorld, build_snapshot, snapshot_with_network_exposure
@@ -36,6 +39,7 @@ from app.planners import plan as build_plan
 from app.planners.interface import PHYSICAL_EXECUTION, LoadSlot, PlanRequest, ShelterHold, preset
 from app.simulation.event_queue import EventQueue
 from app.simulation.metrics import collect_metrics
+from app.simulation.fleet import assign_route, route_to, spawn, state_of, step_units
 from app.validation.validator import validate_plan
 
 
@@ -100,6 +104,9 @@ class FlowSimulation:
         self.last_status = "not_started"
         self.injected: list[Incident] = []
         self.queue = EventQueue(list(scenario.incidents))
+        self.fleet = spawn(list(scenario.rescue_units))
+        self.signals = {item.id: item.model_copy(deep=True) for item in network.traffic_signals}
+        self.action_log: list[ActionLogEntry] = []
 
     def _from_group(self, group: DemandGroup) -> SimUnit:
         self.seq += 1
@@ -123,6 +130,110 @@ class FlowSimulation:
             raise ValueError("Injected incidents must be simulation_only")
         self.injected.append(incident)
         self.queue.add(incident)
+
+    def inject_next_tick(self, incident: Incident, actor: str = "instructor") -> Incident:
+        when = self.tick * self.scenario.tick_s
+        updated = incident.model_copy(update={"effective_at_s": when, "report_at_s": when, "instructor": True, "actor": actor or incident.actor})
+        self.inject(updated)
+        self.log(actor, f"mark {updated.type.value} {updated.id}")
+        return updated
+
+    def withdraw(self, incident_id: str, actor: str = "instructor") -> bool:
+        pending = self.queue.withdraw(incident_id)
+        self.injected = [item for item in self.injected if item.id != incident_id]
+        self.log(actor, f"withdraw {incident_id}")
+        return pending
+
+    def log(self, actor: str, action: str) -> None:
+        self.action_log.append(ActionLogEntry(time_s=self.tick * self.scenario.tick_s, actor=actor, action=action))
+
+    def _signal_extra(self, edge) -> float:
+        delay = 0.0
+        nodes = {edge.from_node, edge.to_node}
+        for signal in self.signals.values():
+            if signal.node not in nodes:
+                continue
+            if signal.mode == "failed":
+                delay += float(self.scenario.tick_s)
+            elif signal.mode == "priority":
+                delay += 2.0
+            else:
+                delay += 12.0
+        return delay
+
+    def set_signal_mode(self, signal_id: str, mode: str, actor: str = "instructor") -> TrafficSignal:
+        signal = self.signals.get(signal_id)
+        if signal is None:
+            raise KeyError(signal_id)
+        if mode not in {"cycle", "priority", "failed"}:
+            raise ValueError("mode must be cycle, priority, or failed")
+        signal.mode = mode  # type: ignore[assignment]
+        self.log(actor, f"signal {signal_id} {mode}")
+        return signal
+
+    def order_unit(self, unit_id: str, action: str, *, target_node: str | None = None, edge_ids: list[str] | None = None) -> str:
+        unit = next((item for item in self.fleet if item.spec.id == unit_id), None)
+        if unit is None:
+            raise KeyError(unit_id)
+        edges = list(edge_ids or [])
+        if action == "hold":
+            unit.held_by_instructor = True
+            unit.phase = "holding"
+            unit.route = []
+            unit.edge_id = None
+        elif action == "release":
+            unit.held_by_instructor = False
+            if unit.phase == "holding":
+                unit.phase = "idle"
+        elif action == "return":
+            unit.held_by_instructor = True
+            path = route_to(self.index, unit.node, unit.spec.base_node, self.world.closed)
+            assign_route(unit, path, "enroute" if path else "idle")
+        elif action == "send":
+            if not target_node:
+                raise ValueError("send requires target_node")
+            unit.held_by_instructor = True
+            path = route_to(self.index, unit.node, target_node, self.world.closed)
+            assign_route(unit, path, "enroute" if path else "idle")
+        elif action == "cordon-on":
+            if not edges:
+                raise ValueError("cordon-on requires edge_ids")
+            unit.held_by_instructor = True
+            unit.phase = "cordon"
+            unit.cordon_edge_ids = list(dict.fromkeys(unit.cordon_edge_ids + edges))
+            self.inject_next_tick(
+                Incident(
+                    id=f"cordon-{unit.spec.id}-{self.tick}",
+                    type=IncidentType.road_closure,
+                    edge_ids=edges,
+                    effective_at_s=0,
+                    report_at_s=0,
+                    source="instructor",
+                    note="Synthetic cordon. Simulated only.",
+                )
+            )
+        elif action == "cordon-off":
+            closing = edges or list(unit.cordon_edge_ids)
+            unit.cordon_edge_ids = [item for item in unit.cordon_edge_ids if item not in closing]
+            if unit.phase == "cordon" and not unit.cordon_edge_ids:
+                unit.phase = "idle"
+                unit.held_by_instructor = False
+            if closing:
+                self.inject_next_tick(
+                    Incident(
+                        id=f"uncordon-{unit.spec.id}-{self.tick}",
+                        type=IncidentType.road_reopen,
+                        edge_ids=closing,
+                        effective_at_s=0,
+                        report_at_s=0,
+                        source="instructor",
+                        note="Cordon lifted in the exercise.",
+                    )
+                )
+        else:
+            raise ValueError("Unknown unit order")
+        self.log("instructor", f"unit {unit_id} {action}")
+        return unit.phase
 
     def run(self) -> SimulationResult:
         last = self.scenario.horizon_s // self.scenario.tick_s
@@ -166,6 +277,7 @@ class FlowSimulation:
             else:
                 status = "no_validated_plan"
         self._move()
+        step_units(self.fleet, self.index, set(self.world.closed), self.scenario.tick_s, self._signal_extra)
         self._accumulate()
         frame = self._frame(time_s, new_reports, status)
         self.frames.append(frame)
@@ -453,7 +565,9 @@ class FlowSimulation:
         unit.phase = "moving"
         unit.edge_id = edge_id
         unit.route_index = route_index
-        unit.remaining_ticks = travel_ticks(edge, unit.mode or unit.modes[0], self.scenario.tick_s)
+        unit.remaining_ticks = travel_ticks(
+            edge, unit.mode or unit.modes[0], self.scenario.tick_s, self._signal_extra(edge)
+        )
         unit.mode = unit.mode or unit.modes[0]
         unit.blocked_ticks = 0
 
@@ -567,6 +681,8 @@ class FlowSimulation:
             plan_id=self.plans[-1].id if self.plans else None,
             plan_status=status,
             notes=list(self._snapshot(time_s).review_flags),
+            rescue_units=[state_of(unit, self.index) for unit in self.fleet],
+            traffic_signals=list(self.signals.values()),
         )
 
     def _assert_conservation(self) -> None:
@@ -625,6 +741,7 @@ class FlowSimulation:
                     "Simulated outcomes under stated assumptions. Not a prediction of injuries, "
                     "deaths, or real evacuation performance."
                 ),
+                "action_log": [entry.model_dump(mode="json") for entry in self.action_log],
             },
             conservation_ok=True,
         )

@@ -29,6 +29,12 @@ class EventQueue:
             self._pending.append((when, rank, incident.id, kind, incident))
         self._pending.sort(key=lambda item: (item[0], item[1], item[2]))
 
+    def withdraw(self, incident_id: str) -> bool:
+        before = len(self._pending)
+        self._pending = [item for item in self._pending if item[2] != incident_id]
+        self._keys = {key for key in self._keys if key[0] != incident_id}
+        return len(self._pending) < before
+
     def pop_due(self, time_s: int) -> list[tuple[str, Incident]]:
         due = [item for item in self._pending if item[0] <= time_s]
         self._pending = [item for item in self._pending if item[0] > time_s]

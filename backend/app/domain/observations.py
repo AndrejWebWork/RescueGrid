@@ -21,8 +21,23 @@ class PhysicalWorld:
             return
         self.applied.add(incident.id)
         kind = incident.type
-        if kind == IncidentType.road_closure:
+        if kind in {IncidentType.road_closure, IncidentType.blocked_road, IncidentType.fire_area, IncidentType.flood_area}:
             self.closed.update(incident.edge_ids)
+        elif kind == IncidentType.damaged_bridge:
+            self.closed.update(incident.edge_ids)
+            value = incident.exposure if incident.exposure is not None else max(incident.severity, 0.6)
+            for edge_id in incident.edge_ids:
+                self.exposure[edge_id] = max(self.exposure.get(edge_id, 0.0), value)
+        elif kind == IncidentType.collapsed_building:
+            factor = 0.4 if incident.capacity_factor is None else incident.capacity_factor
+            value = incident.exposure if incident.exposure is not None else incident.severity
+            for edge_id in incident.edge_ids:
+                self.capacity_factors[edge_id] = min(self.capacity_factors.get(edge_id, 1.0), factor)
+                self.exposure[edge_id] = max(self.exposure.get(edge_id, 0.0), value)
+        elif kind == IncidentType.road_reopen:
+            self.closed.difference_update(incident.edge_ids)
+        elif kind == IncidentType.hospital_capacity_loss:
+            return
         elif kind == IncidentType.capacity_reduction:
             factor = 0.0 if incident.capacity_factor is None else incident.capacity_factor
             for edge_id in incident.edge_ids:
@@ -62,14 +77,22 @@ def build_snapshot(scenario: Scenario, visible: list[Incident], time_s: int, tic
                 f"Report {incident.id} expired at {incident.expires_at_s}s and is not treated as current."
             )
             continue
-        if incident.type == IncidentType.road_closure:
+        if incident.type in {
+            IncidentType.road_closure,
+            IncidentType.blocked_road,
+            IncidentType.fire_area,
+            IncidentType.flood_area,
+            IncidentType.damaged_bridge,
+        }:
             for edge_id in incident.edge_ids:
                 closures.setdefault(edge_id, []).append(incident)
         elif incident.type == IncidentType.contradictory_open:
             for edge_id in incident.edge_ids:
                 opens.setdefault(edge_id, []).append(incident)
-        elif incident.type == IncidentType.capacity_reduction:
-            factor = 0.0 if incident.capacity_factor is None else incident.capacity_factor
+        elif incident.type in {IncidentType.capacity_reduction, IncidentType.collapsed_building}:
+            factor = 0.4 if incident.capacity_factor is None and incident.type == IncidentType.collapsed_building else (
+                0.0 if incident.capacity_factor is None else incident.capacity_factor
+            )
             for edge_id in incident.edge_ids:
                 factors[edge_id] = min(factors.get(edge_id, 1.0), factor)
         elif incident.type == IncidentType.shelter_closure and incident.shelter_id:

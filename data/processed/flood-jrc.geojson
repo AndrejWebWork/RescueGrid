@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.296,
+              41.948
+            ],
+            [
+              21.562,
+              41.948
+            ],
+            [
+              21.562,
+              42.048
+            ],
+            [
+              21.296,
+              42.048
+            ],
+            [
+              21.296,
+              41.948
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "jrc-flood-extent-frame",
+        "note": "Bounding box of the cached JRC WMS snapshot. Not a flood outline.",
+        "image": "data/raw/jrc-flood-rp100.png"
+      }
+    }
+  ]
+}

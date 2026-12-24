@@ -1,23 +1,50 @@
 import type { MedicalView } from "./api";
+import type { Key, Params } from "./i18n";
+
+type T = (key: Key, params?: Params) => string;
+
+function ownershipLabel(value: string | undefined, t: T): string {
+  if (value === "public") return t("ownPublic");
+  if (value === "private") return t("ownPrivate");
+  if (value === "state") return t("ownState");
+  return value || "—";
+}
+
+function statusLabel(value: string, t: T): string {
+  if (value === "open") return t("statusOpen");
+  if (value === "closed") return t("statusClosed");
+  if (value === "overloaded") return t("statusOverloaded");
+  return value;
+}
 
 export function HospitalStatus({
   medical,
   catalog,
+  t,
 }: {
   medical: MedicalView | null | undefined;
   catalog: Array<{ id: string; name: string; status: string; failure_mode: string; beds?: number }>;
+  t: T;
 }) {
   const rows = medical?.hospitals?.length ? medical.hospitals : catalog;
   return (
     <section className="stack">
-      <h1>Hospital status</h1>
-      <p className="warn">Named facilities where the catalog says so. Bed figures are published approximations or left blank. Not a live bed board and not operational capacity.</p>
-      {!rows.length && <p className="muted">This exercise has no synthetic medical case. The Skopje schematic does.</p>}
+      <h1>{t("hospitals")}</h1>
+      <p className="warn">{t("hospitalWarn")}</p>
+      {!rows.length && <p className="muted">{t("noMedicalCase")}</p>}
       {!!rows.length && (
         <div className="table-scroll">
           <table>
             <thead>
-              <tr><th>Hospital</th><th>Type</th><th>Status</th><th>Specialties</th><th>Beds</th><th>Occupied</th><th>Utilization</th></tr>
+              <tr>
+                <th>{t("colHospital")}</th>
+                <th>{t("colType")}</th>
+                <th>{t("colStatus")}</th>
+                <th>{t("colSpecialties")}</th>
+                <th>{t("colBeds")}</th>
+                <th>{t("colOccupied")}</th>
+                <th>{t("colUtilization")}</th>
+              </tr>
             </thead>
             <tbody>
               {rows.map((row) => {
@@ -25,7 +52,6 @@ export function HospitalStatus({
                   beds?: number;
                   occupied?: number;
                   utilization?: number;
-                  overload_risk?: string;
                   city?: string;
                   country?: string;
                   trauma_level?: string;
@@ -35,20 +61,25 @@ export function HospitalStatus({
                   beds_published?: boolean;
                   capacity_source?: string;
                 };
-                const bedsLabel = measured.beds_published === false ? "unpublished" : (measured.beds ?? "—");
+                const bedsLabel = measured.beds_published === false ? t("unpublished") : (measured.beds ?? "—");
                 return (
-                <tr key={row.id}>
-                  <td title={measured.capacity_source || undefined}>
-                    {row.name}
-                    <div className="muted">{measured.beds_published === false ? "beds unpublished" : "approximate published capacity"}</div>
-                  </td>
-                  <td>{measured.ownership ?? "—"}</td>
-                  <td><span className={`mark ${row.status === "closed" ? "physical" : row.status === "overloaded" ? "uncertain" : "known"}`}><i aria-hidden="true" />{row.status}</span></td>
-                  <td>{(measured.specialties ?? []).map((item) => (typeof item === "string" ? item : item.specialty)).join(", ") || "—"}</td>
-                  <td>{bedsLabel}</td>
-                  <td>{measured.occupied ?? "—"}</td>
-                  <td>{measured.utilization ?? "—"}</td>
-                </tr>
+                  <tr key={row.id}>
+                    <td title={measured.capacity_source || undefined}>
+                      {row.name}
+                      <div className="muted">{measured.beds_published === false ? t("bedsUnpublished") : t("approxCapacity")}</div>
+                    </td>
+                    <td>{ownershipLabel(measured.ownership, t)}</td>
+                    <td>
+                      <span className={`mark ${row.status === "closed" ? "physical" : row.status === "overloaded" ? "uncertain" : "known"}`}>
+                        <i aria-hidden="true" />
+                        {statusLabel(row.status, t)}
+                      </span>
+                    </td>
+                    <td>{(measured.specialties ?? []).map((item) => (typeof item === "string" ? item : item.specialty)).join(", ") || "—"}</td>
+                    <td>{bedsLabel}</td>
+                    <td>{measured.occupied ?? "—"}</td>
+                    <td>{measured.utilization ?? "—"}</td>
+                  </tr>
                 );
               })}
             </tbody>
@@ -56,32 +87,42 @@ export function HospitalStatus({
         </div>
       )}
       {medical?.validation && (
-        <p className={medical.validation.valid ? "muted" : "error"}>
-          {medical.validation.valid ? "Medical assignment satisfies the synthetic rules." : "Medical assignment was not accepted."}
-        </p>
+        <p className={medical.validation.valid ? "muted" : "error"}>{medical.validation.valid ? t("medicalValid") : t("medicalInvalid")}</p>
       )}
     </section>
   );
 }
 
-export function MedicalTransfers({ medical }: { medical: MedicalView | null | undefined }) {
+export function MedicalTransfers({ medical, t }: { medical: MedicalView | null | undefined; t: T }) {
   const rows = medical?.assignments ?? [];
   const moves = medical?.transfers ?? [];
   return (
     <section className="stack">
-      <h1>Medical transfers</h1>
-      <p>Routes are chosen after the evacuation plan, on the same reported closures. A diversion restarts from the origin.</p>
-      {!medical && <p className="muted">Run a Skopje exercise to compute synthetic transfers.</p>}
+      <h1>{t("transfers")}</h1>
+      <p>{t("transfersLead")}</p>
+      {!medical && <p className="muted">{t("runForTransfers")}</p>}
       {!!rows.length && (
         <div className="table-scroll">
           <table>
-            <thead><tr><th>Group</th><th>People</th><th>Hospital</th><th>Specialty</th><th>Diverted from</th><th>Why</th></tr></thead>
+            <thead>
+              <tr>
+                <th>{t("colGroup")}</th>
+                <th>{t("colPeople")}</th>
+                <th>{t("colHospital")}</th>
+                <th>{t("colSpecialty")}</th>
+                <th>{t("colDiverted")}</th>
+                <th>{t("colWhy")}</th>
+              </tr>
+            </thead>
             <tbody>
               {rows.map((row) => (
                 <tr key={`${row.group_id}-${row.hospital_id}`}>
                   <td>{row.group_id}</td>
                   <td>{row.count}</td>
-                  <td>{row.hospital_id}{row.cross_border ? " · cross-border" : ""}</td>
+                  <td>
+                    {row.hospital_id}
+                    {row.cross_border ? ` · ${t("crossBorder")}` : ""}
+                  </td>
                   <td>{row.matched_specialty || "—"}</td>
                   <td>{row.diverted_from ?? "—"}</td>
                   <td>{row.reason || "—"}</td>
@@ -94,7 +135,14 @@ export function MedicalTransfers({ medical }: { medical: MedicalView | null | un
       {!!moves.length && (
         <ul className="list">
           {moves.map((row) => (
-            <li key={row.id}>{row.suggestion ? "Suggestion" : "Diversion"}: {row.count} toward {row.to_hospital}. {row.reason}</li>
+            <li key={row.id}>
+              {t("towardHospital", {
+                kind: row.suggestion ? t("suggestion") : t("diversion"),
+                count: row.count,
+                hospital: row.to_hospital,
+                reason: row.reason,
+              })}
+            </li>
           ))}
         </ul>
       )}
@@ -102,17 +150,30 @@ export function MedicalTransfers({ medical }: { medical: MedicalView | null | un
   );
 }
 
-export function ResourceAlerts({ medical }: { medical: MedicalView | null | undefined }) {
+export function ResourceAlerts({ medical, t }: { medical: MedicalView | null | undefined; t: T }) {
   const alerts = medical?.alerts ?? [];
   return (
     <section className="stack">
-      <h1>Resource alerts</h1>
-      <p>Shortages are scenario stock levels. A suggestion is not a shipment and not a dispatch.</p>
-      {medical?.overload_flags?.map((flag) => <p key={flag} className="warn">{flag}</p>)}
-      {!alerts.length && <p className="muted">{medical ? "No synthetic stock is under its minimum." : "Run a Skopje exercise to evaluate stock."}</p>}
+      <h1>{t("alerts")}</h1>
+      <p>{t("alertsLead")}</p>
+      {medical?.overload_flags?.map((flag) => (
+        <p key={flag} className="warn">
+          {flag}
+        </p>
+      ))}
+      {!alerts.length && <p className="muted">{medical ? t("noStockShort") : t("runForStock")}</p>}
       {!!alerts.length && (
         <table>
-          <thead><tr><th>Stock</th><th>Hospital</th><th>Kind</th><th>On hand</th><th>Minimum</th><th>Shortfall</th></tr></thead>
+          <thead>
+            <tr>
+              <th>{t("colStock")}</th>
+              <th>{t("colHospital")}</th>
+              <th>{t("colKind")}</th>
+              <th>{t("colOnHand")}</th>
+              <th>{t("colMinimum")}</th>
+              <th>{t("colShortfall")}</th>
+            </tr>
+          </thead>
           <tbody>
             {alerts.map((row) => (
               <tr key={row.resource_id}>

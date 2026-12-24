@@ -17,7 +17,7 @@ from pathlib import Path
 
 import httpx
 
-from app.domain.models import Network, Node, RoadEdge, TransportMode, canonical_hash
+from app.domain.models import Network, Node, RoadEdge, TrafficSignal, TransportMode, canonical_hash
 from app.ingestion.projection import SKOPJE_PROJECTED_CRS, assert_skopje_area, utm34n_length_m
 from app.ingestion.validate import DataError, validate_network
 
@@ -247,6 +247,7 @@ def build_network_from_osm(
         Node(id=f"n{node_id}", name=f"n{node_id}", lon=nodes_xy[node_id][0], lat=nodes_xy[node_id][1], kind="junction")
         for node_id in sorted(used)
     ]
+    raw_signals = _traffic_signal_nodes(root, nodes_xy)
     west, south, east, north = record["bbox"]
     limitations = [
         "Road topology comes from an OSM-format extract. Completeness is not guaranteed.",
@@ -262,6 +263,14 @@ def build_network_from_osm(
     if dropped:
         limitations.append(f"Dropped {len(dropped)} ways with a missing node reference.")
     version = f"osm-{record['sha256'][:12]}"
+    signals = snap_traffic_signals(graph_nodes, raw_signals)
+    if not signals:
+        limitations.append(
+            "No highway=traffic_signals nodes were found in this extract. "
+            "A separate Overpass node query is required for real signal locations; none were invented."
+        )
+    else:
+        limitations.append(f"{len(signals)} OSM traffic_signals nodes were snapped to the nearest graph junction.")
     network = Network(
         id=network_id,
         name=name,
@@ -277,6 +286,7 @@ def build_network_from_osm(
         nodes=graph_nodes,
         edges=edges,
         limitations=limitations,
+        traffic_signals=signals,
     )
     validate_network(network)
     return network
@@ -323,6 +333,37 @@ def _modes(highway: str) -> list[TransportMode]:
 def _is_bridge(tags: dict[str, str]) -> bool:
     value = tags.get("bridge", "").lower()
     return value not in {"", "no"}
+
+
+def _traffic_signal_nodes(root: ET.Element, nodes_xy: dict[str, tuple[float, float]]) -> list[tuple[str, float, float]]:
+    found: list[tuple[str, float, float]] = []
+    for element in root.findall("node"):
+        node_id = element.get("id")
+        if not node_id or node_id not in nodes_xy:
+            continue
+        tags = {tag.get("k"): tag.get("v") or "" for tag in element.findall("tag")}
+        if tags.get("highway") != "traffic_signals":
+            continue
+        lon, lat = nodes_xy[node_id]
+        found.append((node_id, lon, lat))
+    return found
+
+
+def snap_traffic_signals(graph_nodes: list[Node], raw: list[tuple[str, float, float]]) -> list[TrafficSignal]:
+    if not graph_nodes or not raw:
+        return []
+    signals: list[TrafficSignal] = []
+    used: set[str] = set()
+    for osm_id, lon, lat in raw:
+        best = min(graph_nodes, key=lambda node: (node.lon - lon) ** 2 + (node.lat - lat) ** 2)
+        signal_id = f"sig-{osm_id}"
+        if signal_id in used:
+            continue
+        used.add(signal_id)
+        signals.append(
+            TrafficSignal(id=signal_id, osm_id=osm_id, node=best.id, lon=best.lon, lat=best.lat)
+        )
+    return signals
 
 
 def _failure_domain(way_id: str, tags: dict[str, str]) -> str:

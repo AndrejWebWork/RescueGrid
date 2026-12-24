@@ -1,0 +1,866 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.424287117824,
+          41.98997305814731
+        ]
+      },
+      "properties": {
+        "municipality": "centar",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "43",
+        "Опис": "Куќа на преграда",
+        "Порој": "Горноводњански",
+        "Катастарска општина": "Центар  2",
+        "ЕЛС": "Центар"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.42138180298819,
+          41.99061422530336
+        ]
+      },
+      "properties": {
+        "municipality": "centar",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "1",
+        "Опис": "Куќа на преграда",
+        "Порој": "Муртинец",
+        "Катастарска општина": "Центар  2",
+        "ЕЛС": "Центар"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.41840308963635,
+          41.989274121821545
+        ]
+      },
+      "properties": {
+        "municipality": "centar",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "2",
+        "Опис": "Затрупан канал од нанос",
+        "Порој": "Муртинец",
+        "Катастарска општина": "Центар  2",
+        "ЕЛС": "Центар"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.442829635340573,
+          41.981076499583644
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "3",
+        "Опис": "Завршува канал во улица",
+        "Порој": "Љути дол Канал",
+        "Катастарска општина": "Кисела  Вода  1",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.43428745661011,
+          41.978136930325064
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "4",
+        "Опис": "Нанос во корито од изградба на пат",
+        "Порој": "Љути дол",
+        "Катастарска општина": "Кисела  Вода  1",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.43591509696151,
+          41.977860561323986
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "5",
+        "Опис": "Нанос во корито од изградба на пат",
+        "Порој": "Љути дол",
+        "Катастарска општина": "Кисела  Вода  1",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.438804227513035,
+          41.974967418186
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "6",
+        "Опис": "Нанос во корито од изградба на пат",
+        "Порој": "Маркова Круша",
+        "Катастарска општина": "Кисела  Вода  1",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.40216755887247,
+          42.0011308608296
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "9",
+        "Опис": "Намален профил на канал",
+        "Порој": "Трнодол",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.389339339002007,
+          42.00234595012403
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "10",
+        "Опис": "Паркинг преку цело корито на река",
+        "Порој": "Безимен",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.385683257526964,
+          42.00479008503341
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "11",
+        "Опис": "Намален профил на корито во цевка фи 1000",
+        "Порој": "Бачвишта",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.386201408456742,
+          42.00460821018301
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "12",
+        "Опис": "Намален профил на корито - Мост",
+        "Порој": "Бачвишта",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.404810278817735,
+          41.998959977381816
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "13",
+        "Опис": "Намалена пропусност на корито во цевка фи 1000",
+        "Порој": "Каменов Дол",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.40469476299012,
+          41.99787958712683
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "14",
+        "Опис": "Куќа и паркинг преку цело корито (нема корито)",
+        "Порој": "Каменов Дол",
+        "Катастарска општина": "Долно  Водно",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5505353277321,
+          42.033749524451494
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "15",
+        "Опис": "Намален профил на корито -вегетација",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.552516179451562,
+          42.03788302711136
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "16",
+        "Опис": "Намален профил на корито во 2 цевки фи 1000",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55280185569065,
+          42.038782307882585
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "17",
+        "Опис": "Канал 1м х 1м во корито 6м (почеток)",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.553814004341636,
+          42.039858215950126
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "18",
+        "Опис": "Канал 1м х 1м во корито 6м (крај)",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55384442445727,
+          42.040578593976186
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "19",
+        "Опис": "Намален профил на корито цевка фи 1000 - Мост",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55384755289858,
+          42.04093884125257
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "20",
+        "Опис": "Намален профил на корито цевка фи 1000 - Мост",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.553824171169822,
+          42.04102901966825
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "21",
+        "Опис": "Намален профил на корито цевка фи 1000 - Мост",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.51601909343703,
+          42.0560660258782
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "22",
+        "Опис": "Ненадејно менување на правец на корито",
+        "Порој": "Црешевска Река",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.51614088117146,
+          42.06065881243445
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "23",
+        "Опис": "Менување на траса на корито (плато-плоштад)",
+        "Порој": "Црешевска Река",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.49636619060355,
+          42.04336339844124
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "24",
+        "Опис": "Намален профил на корито цевка фи 1000 - Мост",
+        "Порој": "Смилковски Порој",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.538852357272656,
+          42.040830089641354
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "25",
+        "Опис": "Депониран материјал - целосно затрупан канал",
+        "Порој": "Дрезга",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55370726155389,
+          42.04147991165982
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "26",
+        "Опис": "Намален профил на корито цевка фи 1000 - Мост",
+        "Порој": "Брњарска Река",
+        "Катастарска општина": "Брњарци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.53874996665042,
+          42.05731255445669
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "27",
+        "Опис": "Опасен пороен водотек",
+        "Порој": "Страчински Порој",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.538780131596567,
+          42.05659188993909
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "28",
+        "Опис": "Не постои корито за евакуација на водите (почеток)",
+        "Порој": "Страчински Порој",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.538215861000534,
+          42.05560381833879
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "29",
+        "Опис": "Не постои корито за евакуација на водите (крај)",
+        "Порој": "Страчински Порој",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5366825235883,
+          42.05290903644811
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "30",
+        "Опис": "Нефункц. регулација заполнета со отпад (крај)",
+        "Порој": "Страчински Порој",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.538007380248935,
+          42.055244534269846
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "31",
+        "Опис": "Нефункц. регулација заполнета со отпад (почеток)",
+        "Порој": "Страчински Порој",
+        "Катастарска општина": "Страчинци",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.51271733303984,
+          42.04824512690313
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "32",
+        "Опис": "Значително намалуванје на димензиите на коритото",
+        "Порој": "Црешевска Река",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.51386376130671,
+          42.043556589944686
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "33",
+        "Опис": "Несоодветна траса на регулација",
+        "Порој": "Црешевска Река",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.516794240241666,
+          42.060745937588955
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "34",
+        "Опис": "Нерегулирана притока",
+        "Порој": "Црешевска Река",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.49566857171272,
+          42.0406644434575
+        ]
+      },
+      "properties": {
+        "municipality": "gazi-baba",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "35",
+        "Опис": "Намалена пропусност на корито",
+        "Порој": "Смилковски Порој",
+        "Катастарска општина": "Црешево",
+        "ЕЛС": "Гази Баба"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.40476654799426,
+          41.999680663174345
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "36",
+        "Опис": "Несоодветен влез во пропуст",
+        "Порој": "Каменов Дол",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.40203133618538,
+          42.000590939427184
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "37",
+        "Опис": "Објект врз корито",
+        "Порој": "Трнодоло",
+        "Катастарска општина": "Карпош",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.38723393914985,
+          42.00163254022532
+        ]
+      },
+      "properties": {
+        "municipality": "karpos",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "38",
+        "Опис": "Градежен шут во корито",
+        "Порој": "Бачвишта",
+        "Катастарска општина": "Нерези",
+        "ЕЛС": "Карпош"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.52432448944665,
+          41.935789820215085
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "39",
+        "Опис": "Оштетени напречни објекти",
+        "Порој": "Мала Рада",
+        "Катастарска општина": "Драчево",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.457408567589102,
+          41.962105306058504
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "40",
+        "Опис": "Можност за влез на нанос од копот на Титан Усје",
+        "Порој": "Усјански Порој",
+        "Катастарска општина": "Усје",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.469005858102904,
+          41.973677140291585
+        ]
+      },
+      "properties": {
+        "municipality": "kisela",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "41",
+        "Опис": "Намалена пропустна моќ на корито поради отпад",
+        "Порој": "Усјански Порој",
+        "Катастарска општина": "Усје",
+        "ЕЛС": "Кисела Вода"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.293046698713855,
+          42.03010237521939
+        ]
+      },
+      "properties": {
+        "municipality": "saraj",
+        "source": "data.gov.mk",
+        "crs_source": "EPSG:6316",
+        "kind": "torrent",
+        "Ред. бр.": "42",
+        "Опис": "Намалена пропусна способност",
+        "Порој": "Свиларска Река",
+        "Катастарска општина": "Долно  Свиларе",
+        "ЕЛС": "Сарај"
+      }
+    }
+  ]
+}

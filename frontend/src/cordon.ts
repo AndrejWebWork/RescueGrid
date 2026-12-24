@@ -20,7 +20,7 @@ export type CordonPost = {
   streets: number;
 };
 
-const SIM_PREFIX = "Симулација. Не е извештај од терен.";
+const SIM_PREFIXES = ["Симулација. Не е извештај од терен.", "Simulation. Not a field report."];
 
 function members(feature: Feature): string[] {
   const raw = feature.properties.members;
@@ -38,14 +38,16 @@ function midpoint(feature: Feature): [number, number] | null {
   return [point[0], point[1]];
 }
 
-function placeName(note: string | undefined, roads: Feature[]): string {
-  const cleaned = (note ?? "").replace(SIM_PREFIX, "").trim();
+function placeName(note: string | undefined, roads: Feature[], fallback: string): string {
+  let cleaned = note ?? "";
+  for (const prefix of SIM_PREFIXES) cleaned = cleaned.replace(prefix, "");
+  cleaned = cleaned.trim();
   if (cleaned) return cleaned;
   const named = roads.find((road) => typeof road.properties.name === "string" && road.properties.name);
-  return named ? String(named.properties.name) : "Closed street";
+  return named ? String(named.properties.name) : fallback;
 }
 
-export function cordonPlan(scenario: ScenarioLike | null, geo: FeatureCollection | null, timeS: number): {
+export function cordonPlan(scenario: ScenarioLike | null, geo: FeatureCollection | null, timeS: number, fallback = "Closed street"): {
   posts: CordonPost[];
   geo: FeatureCollection;
 } {
@@ -63,7 +65,7 @@ export function cordonPlan(scenario: ScenarioLike | null, geo: FeatureCollection
       points.reduce((sum, point) => sum + point[1], 0) / points.length,
     ];
     const holding = incident.effective_at_s <= timeS;
-    const place = placeName(incident.note, matched);
+    const place = placeName(incident.note, matched, fallback);
     posts.push({
       id: incident.id,
       place,

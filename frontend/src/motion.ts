@@ -55,7 +55,7 @@ export function indexEdges(features: FeatureCollection["features"]): Map<string,
   return map;
 }
 
-function chain(index: Map<string, Line>, edgeIds: string[]): Line {
+export function chain(index: Map<string, Line>, edgeIds: string[]): Line {
   const out: Line = [];
   for (const id of edgeIds) {
     const segment = index.get(id);
@@ -74,7 +74,7 @@ function lengthOf(line: Line): number {
   return total;
 }
 
-function place(line: Line, fraction: number): { at: [number, number]; bearing: number } | null {
+export function place(line: Line, fraction: number): { at: [number, number]; bearing: number } | null {
   if (line.length < 2) return null;
   const target = Math.max(0, Math.min(1, fraction)) * lengthOf(line);
   let walked = 0;
@@ -100,6 +100,118 @@ function progress(kind: MoverKind, raw: number, done: boolean): number {
   if (kind === "ambulance") return Math.min(1, raw * 1.35);
   if (kind === "people") return Math.min(1, raw * 0.8);
   return Math.min(1, raw);
+}
+
+export const PEOPLE_PER_FIGURE = 500;
+
+export type PersonPose = {
+  id: string;
+  at: [number, number];
+  bearing: number;
+  count: number;
+  queued: boolean;
+  step: 0 | 1;
+};
+
+function capAtClosed(edgeIds: string[], index: Map<string, Line>, closed: Set<string>, fraction: number): { fraction: number; queued: boolean } {
+  let total = 0;
+  const parts = edgeIds.map((id) => {
+    const line = index.get(id);
+    const len = line ? lengthOf(line) : 0;
+    total += len;
+    return { id, len };
+  });
+  if (total <= 0) return { fraction, queued: closed.has(edgeIds[0] ?? "") };
+  let acc = 0;
+  for (const part of parts) {
+    if (closed.has(part.id)) {
+      const cap = acc / total;
+      return { fraction: Math.min(fraction, cap), queued: fraction >= cap - 1e-6 };
+    }
+    acc += part.len;
+  }
+  return { fraction, queued: false };
+}
+
+export function samplePeoplePoses(
+  timeS: number,
+  movers: Mover[],
+  index: Map<string, Line>,
+  closed: Set<string>,
+  playing: boolean,
+  reduce: boolean,
+): PersonPose[] {
+  const poses: PersonPose[] = [];
+  const step: 0 | 1 = playing && !reduce && Math.floor(performance.now() / 220) % 2 === 0 ? 0 : 1;
+  for (const mover of movers) {
+    if (mover.kind !== "people") continue;
+    const span = Math.max(1, mover.arriveS - mover.departS);
+    const done = timeS >= mover.arriveS;
+    if (done && timeS > mover.arriveS + 30) continue;
+    const waiting = timeS + 0.01 < mover.departS;
+    const raw = waiting ? 0 : (timeS - mover.departS) / span;
+    const uncapped = waiting ? 0 : progress(mover.kind, raw, done);
+    const capped = capAtClosed(mover.edges, index, closed, uncapped);
+    const line = chain(index, mover.edges);
+    const copies = Math.min(4, Math.max(1, Math.round(mover.count / PEOPLE_PER_FIGURE)));
+    const each = Math.max(1, Math.round(mover.count / copies));
+    for (let copy = 0; copy < copies; copy += 1) {
+      const placed = place(line, Math.max(0, capped.fraction - copy * 0.03));
+      if (!placed) continue;
+      const rad = (placed.bearing * Math.PI) / 180;
+      const nudge = (copy - (copies - 1) / 2) * 0.000045;
+      poses.push({
+        id: `${mover.id}-p${copy}`,
+        at: [placed.at[0] + Math.cos(rad) * nudge, placed.at[1] - Math.sin(rad) * nudge],
+        bearing: placed.bearing,
+        count: each,
+        queued: waiting || capped.queued,
+        step: waiting || capped.queued || !playing || reduce ? 0 : step,
+      });
+    }
+  }
+  return poses;
+}
+
+export type VehicleRole = "police" | "fire" | "ambulance" | "car";
+
+export type VehiclePose = {
+  id: string;
+  role: VehicleRole;
+  at: [number, number];
+  bearing: number;
+  path: Line;
+  responding: boolean;
+  label: string;
+};
+
+export function sampleMoverPoses(timeS: number, movers: Mover[], index: Map<string, Line>): VehiclePose[] {
+  const poses: VehiclePose[] = [];
+  for (const mover of movers) {
+    if (mover.kind === "people" || mover.kind === "helicopter") continue;
+    if (timeS + 0.01 < mover.departS) continue;
+    const span = Math.max(1, mover.arriveS - mover.departS);
+    const done = timeS >= mover.arriveS;
+    if (done && timeS > mover.arriveS + 30) continue;
+    const raw = (timeS - mover.departS) / span;
+    const fraction = progress(mover.kind, raw, done);
+    const line = chain(index, mover.edges);
+    const copies = Math.min(3, Math.max(1, Math.round(mover.count / 500)));
+    for (let copy = 0; copy < copies; copy += 1) {
+      const placed = place(line, Math.max(0, fraction - copy * 0.04));
+      if (!placed) continue;
+      poses.push({
+        id: `${mover.id}-${copy}`,
+        role: mover.kind === "ambulance" ? "ambulance" : "car",
+        at: placed.at,
+        bearing: placed.bearing,
+        path: line,
+        responding: mover.kind === "ambulance" && !done,
+        label: mover.kind === "ambulance" ? "Ambulance" : "Vehicle",
+      });
+    }
+  }
+  return poses;
 }
 
 export function moverFeatures(timeS: number, movers: Mover[], index: Map<string, Line>): GeoJSON.FeatureCollection {
